@@ -2,30 +2,30 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tanmay Khanna — AI Systems Engineer</title>
-  <meta name="description" content="Tanmay Khanna is an early-career AI Systems Engineer in Lucknow, India. He builds systems that connect data, software, AI, automation, and intelligent agents.">
+  <meta name="description" content="Tanmay Khanna is an Associate AI Engineer at InfoBay.AI in Lucknow, India. He builds Python-based data processing and AI systems, with a focus on reliability, evaluation, automation and agents.">
   <meta name="author" content="Tanmay Khanna">
-  <meta name="theme-color" content="#E6EAEE">
+  <meta name="theme-color" content="#e6eaee">
 
-  <!-- Replace with the final public URL when the site is deployed -->
-  <link rel="canonical" href="https://tomlucasakatgeek.github.io/Tanmay-Khanna-Portfolio-Website/">
+  <!-- Canonical: GitHub Pages URL of this site. -->
+  <link rel="canonical" href="https://tomlucasakatgeek.github.io/Portfolio/">
 
+  <!-- Open Graph / social -->
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Tanmay Khanna">
   <meta property="og:title" content="Tanmay Khanna — AI Systems Engineer">
-  <meta property="og:description" content="I build systems that connect data, software, AI, automation, and intelligent agents.">
-  <meta property="og:url" content="https://tomlucasakatgeek.github.io/Tanmay-Khanna-Portfolio-Website/">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Tanmay Khanna — AI Systems Engineer">
-  <meta name="twitter:description" content="I build systems that connect data, software, AI, automation, and intelligent agents.">
-  <meta name="twitter:creator" content="@KTanmay_hex">
+  <meta property="og:description" content="Building AI systems that work beyond the demo. Associate AI Engineer: data processing, applied AI, evaluation and open source.">
+  <meta property="og:url" content="https://tomlucasakatgeek.github.io/Portfolio/">
+  <meta property="og:image" content="https://tomlucasakatgeek.github.io/Portfolio/assets/images/og-image.png">
+  <meta property="og:image:alt" content="Tanmay Khanna, AI Systems Engineer">
+  <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 
+  <!-- Fonts: the only external request. Every stack has a system fallback, so the site works without it. -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="style.css">
 
   <script type="application/ld+json">
@@ -33,1011 +33,930 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Tanmay Khanna",
-    "jobTitle": "AI Systems Engineer",
+    "jobTitle": "Associate AI Engineer",
+    "description": "Associate AI Engineer (AI Systems) building Python-based data processing and AI systems, with an interest in reliability, evaluation, automation and agents.",
     "worksFor": { "@type": "Organization", "name": "InfoBay.AI" },
     "address": { "@type": "PostalAddress", "addressLocality": "Lucknow", "addressCountry": "IN" },
-    "url": "https://tomlucasakatgeek.github.io/Tanmay-Khanna-Portfolio-Website/",
+    "url": "https://tomlucasakatgeek.github.io/Portfolio/",
     "sameAs": [
       "https://github.com/TomLucasakaTGeek",
       "https://www.linkedin.com/in/khannatanmay/",
       "https://x.com/KTanmay_hex"
-    ]
+    ],
+    "knowsAbout": ["AI systems", "Data processing", "Computer vision", "AI evaluation", "Backend engineering", "Model Context Protocol", "Open source"]
   }
   </script>
+  <script src="script.js" defer></script>
 </head>
 
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M19 12l-7 7-7-7"/></symbol>
+  </svg>
 
-  <!-- ============ NAVIGATION ============ -->
-  <header class="nav" data-nav>
-    <div class="nav__bar wrap">
-      <a class="nav__brand" href="#top" aria-label="Tanmay Khanna, back to top">
-        <svg class="nav__mark" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
-          <path d="M5 6h6v6h8M11 12v6" fill="none" stroke="currentColor" stroke-width="1.5"/>
-          <rect x="2.5" y="3.5" width="5" height="5" fill="var(--film)" stroke="currentColor" stroke-width="1.5"/>
-          <rect x="9" y="9.5" width="5" height="5" fill="var(--cobalt)" stroke="var(--cobalt)" stroke-width="1.5"/>
-          <rect x="16.5" y="9.5" width="5" height="5" fill="var(--film)" stroke="currentColor" stroke-width="1.5"/>
-          <rect x="9" y="16" width="5" height="5" fill="var(--film)" stroke="currentColor" stroke-width="1.5"/>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="site-header__inner">
+      <a class="brand" href="#top" aria-label="Tanmay Khanna, back to top">
+        <svg class="brand__mark" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 18 12 5l7 13H5z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <rect x="2.5" y="15.5" width="5" height="5" fill="#e6eaee" stroke="currentColor" stroke-width="1.5"/>
+          <rect x="16.5" y="15.5" width="5" height="5" fill="#e6eaee" stroke="currentColor" stroke-width="1.5"/>
+          <rect x="9" y="2" width="6" height="6" fill="#f2a93b"/>
         </svg>
         <span>Tanmay Khanna</span>
+        <span class="brand__role">ai systems</span>
       </a>
-
-      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-nav-toggle>
-        <span class="sr-only">Menu</span>
-        <span class="nav__bars" aria-hidden="true"><i></i><i></i></span>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span><span class="nav-toggle__bars" aria-hidden="true"></span>
       </button>
-
-      <nav id="nav-menu" class="nav__menu" aria-label="Primary" data-nav-menu>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
         <ul>
-          <li><a href="#about" data-nav-link="about">About</a></li>
-          <li><a href="#experience" data-nav-link="experience">Experience</a></li>
-          <li><a href="#systems" data-nav-link="systems">Systems</a></li>
-          <li><a href="#research" data-nav-link="research">Research</a></li>
-          <li><a href="#opensource" data-nav-link="opensource">Open Source</a></li>
-          <li><a href="#projects" data-nav-link="projects">Projects</a></li>
-          <li><a href="#contact" data-nav-link="contact">Contact</a></li>
+          <li><a href="#about" data-nav="about">About</a></li>
+          <li><a href="#experience" data-nav="experience">Experience</a></li>
+          <li><a href="#cases" data-nav="cases">Case studies</a></li>
+          <li><a href="#reliability" data-nav="reliability">Reliability</a></li>
+          <li><a href="#agentic" data-nav="agentic">Agentic</a></li>
+          <li><a href="#open-source" data-nav="open-source">Open Source</a></li>
+          <li><a href="#projects" data-nav="projects">Projects</a></li>
+          <li><a href="#contact" data-nav="contact">Contact</a></li>
         </ul>
       </nav>
     </div>
-    <div class="nav__progress" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"><span></span></div>
   </header>
-
-  <nav class="rail" aria-hidden="true" data-rail></nav>
 
   <main id="main">
 
-    <!-- ============ HERO ============ -->
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="wrap hero__grid">
+    <!-- ===================================================== HERO -->
+    <section class="hero" data-nav="" aria-labelledby="hero-title">
+      <div class="container hero__grid">
         <div class="hero__copy">
-          <p class="hero__where mono">Tanmay Khanna, Lucknow, India</p>
-          <h1 id="hero-title" class="hero__title">AI Systems Engineer</h1>
-          <p class="hero__lede">Building intelligent systems across data, AI, agents, automation, and open source.</p>
-          <p class="hero__intro">
-            I work at the intersection of the layers that have to hold together before an AI system is useful.
-            Pick a stage below to find it on the map.
-          </p>
-
-          <ul class="chain" aria-label="The stages I work across">
-            <li><button type="button" class="chain__btn" data-stage="0">data</button></li>
-            <li><button type="button" class="chain__btn" data-stage="1">software</button></li>
-            <li><button type="button" class="chain__btn" data-stage="2">AI</button></li>
-            <li><button type="button" class="chain__btn" data-stage="3">agents</button></li>
-            <li><button type="button" class="chain__btn" data-stage="4">systems</button></li>
-            <li><button type="button" class="chain__btn" data-stage="5">evaluation</button></li>
-          </ul>
-
+          <p class="path"><span>~/tanmay-khanna</span><span class="path__sep" aria-hidden="true">/</span><span>lucknow, india</span></p>
+          <h1 id="hero-title">Building AI systems that work beyond the demo.<span class="caret" aria-hidden="true"></span></h1>
+          <p class="hero__role"><span>Associate AI Engineer</span><span>AI Systems</span><span>Data Processing</span><span>Reliability</span><span>Open Source</span></p>
+          <p class="hero__intro">I work across data processing, software engineering, and applied AI — building automation and processing systems, investigating failure modes, and exploring how intelligent systems can be evaluated and made more reliable.</p>
+          <ol class="chain" aria-label="Focus areas. Select one to light it up in the system map.">
+            <li><button class="chain__btn" type="button" data-stage="0" aria-pressed="true">Data</button></li>
+            <li><button class="chain__btn" type="button" data-stage="1" aria-pressed="false">Software</button></li>
+            <li><button class="chain__btn" type="button" data-stage="2" aria-pressed="false">AI</button></li>
+            <li><button class="chain__btn" type="button" data-stage="3" aria-pressed="false">Automation</button></li>
+            <li><button class="chain__btn" type="button" data-stage="4" aria-pressed="false">Evaluation</button></li>
+          </ol>
           <div class="actions">
-            <a class="btn btn--primary" href="#systems">View work</a>
-            <a class="btn" href="https://github.com/TomLucasakaTGeek" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
-            <a class="btn" href="https://www.linkedin.com/in/khannatanmay/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>
-            <a class="btn" href="https://x.com/KTanmay_hex" target="_blank" rel="noopener noreferrer">X<span class="sr-only"> (opens in a new tab)</span></a>
-            <a class="btn" data-config="resume" href="#" target="_blank" rel="noopener noreferrer" hidden>Resume<span class="sr-only"> (opens in a new tab)</span></a>
+            <a class="btn btn--primary" href="#cases"><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>Explore my work</a>
+            <a class="btn" href="https://github.com/TomLucasakaTGeek" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+            <a class="btn" href="https://www.linkedin.com/in/khannatanmay/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+            <!-- RESUME: add only once the current version is confirmed.
+            <a class="btn" href="assets/Tanmay_Khanna_Resume.pdf" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Resume</a> -->
+          </div>
+          <p class="hero__more">Also on <a href="https://x.com/KTanmay_hex" target="_blank" rel="noopener noreferrer">X (@KTanmay_hex)</a></p>
+        </div>
+
+        <div class="instrument hero__viz">
+          <div class="instrument__bar"><span class="led" aria-hidden="true"></span><span>system-map</span><span class="instrument__bar-end">move the cursor, or pick a stage</span></div>
+          <div class="hero__canvas-wrap">
+            <canvas id="hero-canvas" role="img" aria-label="Animated network of five linked nodes: data, software, AI, automation, evaluation. It reacts to the cursor."></canvas>
+          </div>
+          <div class="hero__readout">
+            <div class="hero__readout-head"><span data-ro-index>01/05</span><strong data-ro-title>DATA</strong></div>
+            <p data-ro-text>Raw multimodal data, filtered, validated, deduplicated and structured until a dataset can be trusted.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== ABOUT -->
+    <section class="section" id="about" data-nav="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="path">~/about</p>
+          <h2 id="about-title">I like to understand a system before I build on it.</h2>
+          <p>Python-based data processing and AI systems, with an interest in reliability, evaluation, automation and intelligent agents.</p>
+        </header>
+
+        <div class="two-col two-col--about">
+          <div class="prose">
+            <p>I build Python-based data processing and AI systems. My habit is to go down to first principles: understand how a system actually works and where it breaks, then turn that into software that runs.</p>
+            <p>At InfoBay.AI, where I work full-time as an Associate AI Engineer, that means the data layer of AI: filtering, validating, structuring and processing datasets for AI labs. Outside work I build evaluation tooling, contribute to open-source codebases and explore agent architectures.</p>
+            <p>I'm early in my career. What I can offer is depth in a few areas, a steady rate of learning, and work you can read. This site marks what is shipped, what is an open pull request, what is only a concept, and what I am still exploring.</p>
+          </div>
+
+          <div class="instrument terminal" data-typewriter>
+            <div class="instrument__bar"><span class="led" aria-hidden="true"></span><span>tanmay@lab:~</span></div>
+            <div class="terminal__body" role="group" aria-label="Terminal summary of who Tanmay is">
+              <span class="tw-line tw-line--cmd">whoami</span>
+              <span class="tw-line tw-line--out">tanmay khanna, associate ai engineer (full-time, early career)</span>
+              <span class="tw-line tw-line--cmd">cat focus.txt</span>
+              <span class="tw-line tw-line--out">data → software → ai → automation → evaluation</span>
+              <span class="tw-line tw-line--cmd">git remote -v</span>
+              <span class="tw-line tw-line--out">origin  github.com/TomLucasakaTGeek</span>
+              <span class="tw-line tw-line--cmd">status --honest</span>
+              <span class="tw-line tw-line--out"><span class="k">work</span>         data and image processing at InfoBay.AI
+<span class="k">public</span>       Reliability-Lab, JerrIt, Zwip-AI, and more
+<span class="k">open PR</span>      jenkinsci/mcp-server-plugin #271
+<span class="k">concept</span>      Local Agentic Job Engine (not built yet)
+<span class="k">exploring</span>    Frappe / ERPNext, CERN-HSF Phoenix</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== EXPERIENCE -->
+    <section class="section" id="experience" data-nav="experience" aria-labelledby="exp-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="path">~/experience</p>
+          <h2 id="exp-title">The engineering layer between raw data and an AI dataset.</h2>
+          <p>InfoBay.AI works with datasets for AI labs: procuring, cleaning, structuring and processing data. My part is the processing and automation engineering.</p>
+        </header>
+
+        <article class="tb" id="infobay" data-tech="python opencv pillow ocr validation metadata dedup structuring multimodal browser-automation remote" data-name="InfoBay.AI work">
+          <div class="tb__title">
+            <h3>Associate AI Engineer</h3>
+            <span class="badge badge--done">Full-time</span>
+          </div>
+          <div class="tb__meta">
+            <div class="tb__cell"><span class="tb__label">Company</span>InfoBay.AI</div>
+            <div class="tb__cell"><span class="tb__label">Location</span>Lucknow, India</div>
+            <div class="tb__cell"><span class="tb__label">Joined</span>2026</div>
+            <div class="tb__cell"><span class="tb__label">Focus</span>Python data processing and automation</div>
+          </div>
+        </article>
+
+        <p class="lede-quote" style="margin-top: clamp(28px, 4vw, 48px);">I work on the engineering layer that transforms raw data into structured, validated, usable datasets for AI applications.</p>
+
+        <div class="explorer" data-tabs>
+          <div class="explorer__tabs" role="tablist" aria-label="Areas of work at InfoBay.AI" aria-orientation="vertical">
+            <button class="tab" role="tab" id="tab-ex-data" aria-controls="panel-ex-data" aria-selected="true" type="button">Data processing systems</button>
+            <button class="tab" role="tab" id="tab-ex-cv" aria-controls="panel-ex-cv" aria-selected="false" tabindex="-1" type="button">Computer vision and images</button>
+            <button class="tab" role="tab" id="tab-ex-pii" aria-controls="panel-ex-pii" aria-selected="false" tabindex="-1" type="button">PII detection and redaction</button>
+            <button class="tab" role="tab" id="tab-ex-info" aria-controls="panel-ex-info" aria-selected="false" tabindex="-1" type="button">Infographic detection</button>
+            <button class="tab" role="tab" id="tab-ex-ops" aria-controls="panel-ex-ops" aria-selected="false" tabindex="-1" type="button">Automation and operations</button>
+          </div>
+
+          <div class="explorer__panel" role="tabpanel" id="panel-ex-data" aria-labelledby="tab-ex-data" tabindex="0">
+            <h3>Data processing systems</h3>
+            <p>Python-based processing and automation that turns raw datasets into something usable and reliable. Each step exists to make the next one trustworthy.</p>
+            <ul class="plain-list">
+              <li>Raw-data filtering and structuring</li>
+              <li>Dataset validation and quality checks</li>
+              <li>Metadata extraction and transformation</li>
+              <li>Data segregation and sampling</li>
+              <li>Reliability and failure handling</li>
+              <li>Automation of repetitive processing tasks</li>
+            </ul>
+            <p style="margin-top:1rem">The work spans modalities: audio (including bulk deduplication with cosine-similarity-based duplicate detection at terabyte scale), images, video and medical imaging (DICOM filtering).</p>
+          </div>
+
+          <div class="explorer__panel" role="tabpanel" id="panel-ex-cv" aria-labelledby="tab-ex-cv" tabindex="0" hidden>
+            <h3>Computer vision and image processing</h3>
+            <p>Image data in difficult formats: CAD, PSD, Figma, detailed 3D graphics and technical STEM infographics.</p>
+            <ul class="plain-list">
+              <li>Image classification and segregation</li>
+              <li>OpenCV and Pillow</li>
+              <li>OCR-based processing</li>
+              <li>Layout and visual-density analysis</li>
+              <li>Selective OCR and batching optimisations</li>
+            </ul>
+            <p style="margin-top:1rem">One optimisation in a category-wise segregation step ran roughly 50% faster. That figure applies to that step only. <a href="#cases" data-open-tab="tab-cs-seg">Read what it does and doesn't mean</a>.</p>
+          </div>
+
+          <div class="explorer__panel" role="tabpanel" id="panel-ex-pii" aria-labelledby="tab-ex-pii" tabindex="0" hidden>
+            <h3>PII detection and redaction</h3>
+            <p>An OCR-based workflow that finds sensitive text in images and redacts those regions. It evolved through more than one approach, and it is not presented as a universal PII detector.</p>
+            <ol class="micro-flow" aria-label="Redaction workflow">
+              <li>OCR</li><li>pattern detection</li><li>region identification</li><li>redaction</li>
+            </ol>
+            <p style="margin-top:1rem"><a href="#cases" data-open-tab="tab-cs-pii">Read the case study</a></p>
+          </div>
+
+          <div class="explorer__panel" role="tabpanel" id="panel-ex-info" aria-labelledby="tab-ex-info" tabindex="0" hidden>
+            <h3>Infographic detection</h3>
+            <p>An investigation into recognising technical infographics using image processing rather than a heavier model: OCR, visual density, layout, text distribution and entropy. Some model-based approaches were tried and discarded because they did not improve performance.</p>
+            <p><a href="#cases" data-open-tab="tab-cs-info">Read the case study</a></p>
+          </div>
+
+          <div class="explorer__panel" role="tabpanel" id="panel-ex-ops" aria-labelledby="tab-ex-ops" tabindex="0" hidden>
+            <h3>Automation and operational engineering</h3>
+            <p>The tooling and operations that make processing repeatable at volume.</p>
+            <ul class="plain-list">
+              <li>Python automation</li>
+              <li>Browser automation and testing</li>
+              <li>Remote processing environments</li>
+              <li>Data movement and archival workflows (NAS)</li>
+              <li>Operational reliability and processing efficiency</li>
+            </ul>
           </div>
         </div>
 
-        <figure class="hero__viz panel" aria-labelledby="viz-name">
-          <canvas id="net-canvas" aria-hidden="true"></canvas>
-          <figcaption class="viz__cap">
-            <span class="viz__name mono" id="viz-name">data</span>
-            <span class="viz__text" id="viz-text" aria-live="polite">Raw audio, images, video, and medical files, filtered, checked, and deduplicated until a dataset can be trusted.</span>
-          </figcaption>
+        <figure class="diagram instrument" data-diagram="pipeline" style="margin-top: clamp(40px, 6vw, 72px);">
+          <div class="instrument__bar diagram__bar">
+            <span class="led" aria-hidden="true"></span><span>fig.1 dataset lifecycle</span>
+            <div class="diagram__controls"><button class="mini" type="button" data-action="toggle" aria-pressed="true">Pause</button></div>
+          </div>
+          <div class="diagram__stage" data-dg-stage></div>
+          <p class="diagram__readout" data-readout>Hover or focus a stage to see what happens there.</p>
+          <ul class="legend" aria-hidden="true">
+            <li><i class="dot c-signal"></i>incoming</li><li><i class="dot c-accent"></i>passed deduplication</li><li><i class="dot c-bad"></i>rejected along the way</li>
+          </ul>
+          <figcaption>Illustrative flow. It shows the shape of the work and implies no throughput or volume numbers.</figcaption>
+          <ol class="sr-only">
+            <li>Source</li><li>Procurement</li><li>Filtering</li><li>Quality control</li><li>Deduplication</li><li>Transformation</li><li>Processing</li><li>Archival</li><li>AI dataset</li>
+          </ol>
         </figure>
       </div>
     </section>
 
-    <!-- ============ ABOUT ============ -->
-    <section class="sheet" id="about" data-sheet="about" data-rail-label="about" aria-labelledby="about-title">
-      <div class="wrap sheet__grid">
-        <div class="sheet__tab"><span class="sheet__idx mono">01</span><span class="sheet__name mono">about</span></div>
-        <div class="sheet__body">
-          <h2 id="about-title" class="statement">I build systems that connect data, software, AI, automation, and intelligent agents.</h2>
+    <!-- ===================================================== CASE STUDIES -->
+    <section class="section" id="cases" data-nav="cases" aria-labelledby="cases-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="path">~/case-studies</p>
+          <h2 id="cases-title">Problems I have actually worked on.</h2>
+          <p>Every write-up has the same shape: problem, constraints, investigation, design decisions, implementation, validation, results, limitations. Company work is described without client names, data or internal code.</p>
+        </header>
 
-          <div class="about__grid">
-            <div class="prose">
-              <p>
-                I like to understand a system from first principles before I add anything to it. That habit shows up
-                everywhere in my work: reading a codebase until its structure makes sense, breaking a vague problem
-                into constraints, and turning a complicated idea into software that runs.
-              </p>
-              <p>
-                So far my work spans backend systems, AI applications, RAG, agents, MCP, multimodal data,
-                automation, data processing, open source, and evaluation. It moves between low-level engineering, like
-                deduplicating audio in bulk, and higher-level AI design, like deciding how an agent should behave when
-                a fixed workflow breaks.
-              </p>
-              <p>
-                I'm early in my career. My current role at InfoBay.AI began in 2026, so what I bring is depth in a few
-                areas, breadth across the stack, and a steady rate of learning. The rest of this page shows the work
-                instead of claiming it.
-              </p>
-            </div>
+        <div class="explorer" data-tabs>
+          <div class="explorer__tabs" role="tablist" aria-label="Engineering case studies" aria-orientation="vertical">
+            <button class="tab" role="tab" id="tab-cs-pii" aria-controls="panel-cs-pii" aria-selected="true" type="button">PII detection and redaction</button>
+            <button class="tab" role="tab" id="tab-cs-seg" aria-controls="panel-cs-seg" aria-selected="false" tabindex="-1" type="button">Image segregation speed-up</button>
+            <button class="tab" role="tab" id="tab-cs-info" aria-controls="panel-cs-info" aria-selected="false" tabindex="-1" type="button">Infographic detection</button>
+            <button class="tab" role="tab" id="tab-cs-rl" aria-controls="panel-cs-rl" aria-selected="false" tabindex="-1" type="button">Reliability-Lab</button>
+            <button class="tab" role="tab" id="tab-cs-jenkins" aria-controls="panel-cs-jenkins" aria-selected="false" tabindex="-1" type="button">Jenkins MCP: validateJenkinsfile</button>
+          </div>
 
-            <figure class="term instrument" data-typer aria-label="Terminal session: whoami, location, focus, and status">
-              <div class="term__bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">lab</span></div>
-              <div class="term__screen mono" aria-hidden="true">
-                <p><span class="term__p">tanmay@lab:~$</span> <span data-type="whoami"></span></p>
-                <p class="term__o"><span data-type="Tanmay Khanna, AI Systems Engineer" data-fast></span></p>
-                <p><span class="term__p">tanmay@lab:~$</span> <span data-type="cat focus.txt"></span></p>
-                <p class="term__o"><span data-type="multimodal data, agent architectures, evaluation" data-fast></span></p>
-                <p><span class="term__p">tanmay@lab:~$</span> <span data-type="cat status.txt"></span></p>
-                <p class="term__o"><span data-type="early career, learning fast, building in public" data-fast></span><span class="term__caret"></span></p>
+          <!-- PII -->
+          <div class="explorer__panel" role="tabpanel" id="panel-cs-pii" aria-labelledby="tab-cs-pii" tabindex="0">
+            <div class="badges"><span class="badge badge--done">Professional work</span><span class="badge badge--plain">Not a universal PII detector</span></div>
+            <h3 style="margin-top:.8rem">PII detection and redaction in images</h3>
+            <dl class="dossier">
+              <div class="dossier__row"><dt>Problem</dt><dd>Image datasets can contain sensitive text, such as names, identifiers and internal markers, that has to be removed before the data is usable. Doing that by hand across many images is slow and inconsistent.</dd></div>
+              <div class="dossier__row"><dt>Constraints</dt><dd>Image content varies widely. OCR output is imperfect. Redaction has to hide the right region, and failures should not pass silently.</dd></div>
+              <div class="dossier__row"><dt>Investigation</dt><dd>I started from how the manual workflow actually worked, hand-erasing regions in an image editor, and asked which parts were repeatable. Then I looked at where OCR misses or misreads text.</dd></div>
+              <div class="dossier__row"><dt>Design decisions</dt><dd>Keep it a pipeline of separable steps (OCR, pattern detection, region identification, redaction) so each can be checked on its own. Use regex for project-specific patterns and organisational identifiers because explicit rules are easy to audit.</dd></div>
+              <div class="dossier__row"><dt>Implementation</dt><dd>Python. OCR for text and positions, regex-based detection with project-specific patterns, identification of sensitive text regions, and region-based solid-colour redaction. The approach later evolved: a teammate added VLM-assisted coordinate extraction for cases where OCR coordinates were unreliable, and I evaluated it before it fed the same redaction step.</dd></div>
+              <div class="dossier__row"><dt>Validation</dt><dd>Redacted outputs are validated before use. The specific checks are internal and not described here.</dd></div>
+              <div class="dossier__row"><dt>Results</dt><dd>A working redaction workflow built from OCR, patterns and region painting. No detection-accuracy figure is claimed on this page.</dd></div>
+              <div class="dossier__row"><dt>Limitations</dt><dd>OCR errors and unusual layouts can cause missed or misplaced regions. Regex only finds patterns it has been given. VLM coordinates help with edge cases but are not a guarantee.</dd></div>
+            </dl>
+            <figure class="diagram instrument" data-diagram="pii" style="margin-top:1.5rem">
+              <div class="instrument__bar diagram__bar">
+                <span class="led" aria-hidden="true"></span><span>fig.2 redaction pipeline</span>
+                <div class="diagram__controls">
+                  <button class="mini" type="button" data-action="toggle" aria-pressed="true">Pause</button>
+                  <button class="mini" type="button" data-action="step">Step</button>
+                </div>
               </div>
-              <p class="sr-only">whoami: Tanmay Khanna, AI Systems Engineer. Focus: multimodal data, agent architectures, evaluation. Status: early career, learning fast, building in public.</p>
+              <div class="diagram__stage" data-dg-stage></div>
+              <p class="diagram__readout" data-readout>Hover or focus a stage, or press Step.</p>
+              <figcaption>Image → OCR → pattern detection → region identification → redaction → validation. The dashed node is a later addition.</figcaption>
+              <ol class="sr-only"><li>Image input</li><li>OCR</li><li>Pattern detection</li><li>Region identification, with VLM-assisted coordinates added later</li><li>Redaction</li><li>Validation</li></ol>
             </figure>
           </div>
 
-          <dl class="threads">
-            <div><dt>Data infrastructure</dt><dd>Filtering, structuring, quality checks, deduplication, and archival for multimodal datasets.</dd></div>
-            <div><dt>Backend and AI applications</dt><dd>APIs, RAG pipelines, and tool-using services built with FastAPI, Node.js, and LangGraph.</dd></div>
-            <div><dt>Agents and automation</dt><dd>Deterministic browser automation with agentic fallback, MCP integrations, and human approval where it matters.</dd></div>
-            <div><dt>Evaluation and research</dt><dd>Measuring what a model actually does, and analysing where and why it fails.</dd></div>
-            <div><dt>Open source</dt><dd>Reading, refactoring, and contributing to real codebases.</dd></div>
-          </dl>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ EXPERIENCE ============ -->
-    <section class="sheet" id="experience" data-sheet="experience" data-rail-label="experience" aria-labelledby="experience-title">
-      <div class="wrap sheet__grid">
-        <div class="sheet__tab"><span class="sheet__idx mono">02</span><span class="sheet__name mono">experience</span></div>
-        <div class="sheet__body">
-          <div class="role">
-            <h2 id="experience-title" class="role__title">Junior AI Engineer</h2>
-            <p class="role__org">InfoBay.AI</p>
-            <p class="role__meta mono">Lucknow, India. <time>2026</time> to present.</p>
+          <!-- Segregation -->
+          <div class="explorer__panel" role="tabpanel" id="panel-cs-seg" aria-labelledby="tab-cs-seg" tabindex="0" hidden>
+            <div class="badges"><span class="badge badge--done">Professional work</span><span class="badge badge--plain">Narrow, single-step result</span></div>
+            <h3 style="margin-top:.8rem">Speeding up category-wise image segregation</h3>
+            <dl class="dossier">
+              <div class="dossier__row"><dt>Problem</dt><dd>Category-wise image segregation was a slow step inside a larger image-processing workflow.</dd></div>
+              <div class="dossier__row"><dt>Constraints</dt><dd>Inputs include difficult formats (CAD, PSD, Figma, detailed 3D graphics, STEM infographics). The step runs over large volumes, and the categories and surrounding logic had to stay the same.</dd></div>
+              <div class="dossier__row"><dt>Investigation</dt><dd>I looked for where the step spent its time and tried selective OCR, batching and quantization.</dd></div>
+              <div class="dossier__row"><dt>Design decisions</dt><dd>Change one thing at a time, and leave the categories and downstream steps alone, so any difference can be traced to a specific change.</dd></div>
+              <div class="dossier__row"><dt>Implementation</dt><dd>Python with OpenCV and Pillow. OCR only where it was needed, batched processing, and quantization applied in the category-wise segregation workflow.</dd></div>
+              <div class="dossier__row"><dt>Validation</dt><dd>Compared run time for that step before and after the change.</dd></div>
+              <div class="dossier__row"><dt>Results</dt><dd>Segregation in that step ran approximately 50% faster.</dd></div>
+              <div class="dossier__row"><dt>Limitations</dt><dd>This is the result of one optimisation in one step. Benchmark conditions, input mix and any effect on accuracy were not formally characterised, so it must not be read as an overall pipeline speed-up or a general claim about quantization.</dd></div>
+            </dl>
           </div>
 
-          <p class="lede">I work across the data lifecycle required to make multimodal AI systems possible.</p>
-          <div class="prose prose--wide">
-            <p>
-              The job is not scraping. It's everything between raw files and a dataset a model can be trained or
-              evaluated on: deciding what belongs, structuring it, checking it, removing what shouldn't be there, and
-              moving it safely at scale. I've worked with audio, images, video, and multimodal datasets.
-            </p>
+          <!-- Infographic -->
+          <div class="explorer__panel" role="tabpanel" id="panel-cs-info" aria-labelledby="tab-cs-info" tabindex="0" hidden>
+            <div class="badges"><span class="badge badge--done">Professional work</span><span class="badge badge--research">Investigation</span></div>
+            <h3 style="margin-top:.8rem">Detecting technical infographics</h3>
+            <dl class="dossier">
+              <div class="dossier__row"><dt>Problem</dt><dd>Pick technical and STEM infographics out of large image collections, where simple rules misfire and heavy processing is expensive at volume.</dd></div>
+              <div class="dossier__row"><dt>Constraints</dt><dd>Wildly varying layouts. OCR is costly per image. Decisions have to be made at volume.</dd></div>
+              <div class="dossier__row"><dt>Investigation</dt><dd>I tested different signals: word spacing, visual density, entropy and other image statistics, layout and text distribution. I also looked at how to cut OCR cost with selective OCR and batching.</dd></div>
+              <div class="dossier__row"><dt>Design decisions</dt><dd>Prefer cheap image signals first and run OCR only where needed. Judge each approach by its measured effect on performance, not by how sophisticated it is. A model-based integration was removed because it made performance worse.</dd></div>
+              <div class="dossier__row"><dt>Implementation</dt><dd>Python image processing and OCR combined with signal-based heuristics, tuned against the data.</dd></div>
+              <div class="dossier__row"><dt>Validation</dt><dd>Approaches were compared on their effect on performance. Those that did not help were dropped.</dd></div>
+              <div class="dossier__row"><dt>Results</dt><dd>A signal-based approach with selective OCR and batching was kept, and the model-based integration was discarded. No headline metric is claimed.</dd></div>
+              <div class="dossier__row"><dt>Limitations</dt><dd>Heuristic signals can misclassify unusual layouts and thresholds depend on the data. This is not presented as a finished or universal infographic classifier.</dd></div>
+            </dl>
           </div>
 
-          <div class="tabs" data-tabs>
-            <div class="tabs__list" role="tablist" aria-label="Areas of work at InfoBay.AI">
-              <button role="tab" type="button" id="tab-data" aria-controls="panel-data" aria-selected="true">Data processing</button>
-              <button role="tab" type="button" id="tab-audio" aria-controls="panel-audio" aria-selected="false" tabindex="-1">Audio</button>
-              <button role="tab" type="button" id="tab-images" aria-controls="panel-images" aria-selected="false" tabindex="-1">Images</button>
-              <button role="tab" type="button" id="tab-video" aria-controls="panel-video" aria-selected="false" tabindex="-1">Video</button>
-              <button role="tab" type="button" id="tab-medical" aria-controls="panel-medical" aria-selected="false" tabindex="-1">Medical</button>
-              <button role="tab" type="button" id="tab-infra" aria-controls="panel-infra" aria-selected="false" tabindex="-1">Automation and infrastructure</button>
+          <!-- Reliability-Lab -->
+          <div class="explorer__panel" role="tabpanel" id="panel-cs-rl" aria-labelledby="tab-cs-rl" tabindex="0" hidden>
+            <div class="badges"><span class="badge badge--done">Public repo</span><span class="badge badge--plain">Synthetic fixtures, not a production platform</span></div>
+            <h3 style="margin-top:.8rem">Reliability-Lab: evaluate, trace, and regression-test an assistant</h3>
+            <p style="color:var(--ink-2);max-width:62ch">Built for an AI internship application as an engineering exercise in evaluation. <a href="https://github.com/TomLucasakaTGeek/Reliability-Lab" target="_blank" rel="noopener noreferrer">Source on GitHub</a>.</p>
+            <dl class="dossier">
+              <div class="dossier__row"><dt>Problem</dt><dd>An assistant can return valid JSON and still be wrong: a wrong answer, missing facts, a prohibited claim, or an answer to a request it should refuse. A few good examples do not establish reliability.</dd></div>
+              <div class="dossier__row"><dt>Constraints</dt><dd>Local and deterministic, with no external model, API key, cloud account, database or frontend build. Every failure has to be reproducible and explainable.</dd></div>
+              <div class="dossier__row"><dt>Investigation</dt><dd>A synthetic information assistant with nine controlled fault modes plus a normal baseline, so each failure type can be injected on purpose and checked for detection.</dd></div>
+              <div class="dossier__row"><dt>Design decisions</dt><dd>Expected behaviour is written independently of the application's output. Strict Pydantic contracts and all-or-nothing dataset validation, with a SHA-256 of the exact dataset bytes. Five independent checks, where a skipped check never counts as a pass. Evaluation and comparison live in Python; the dashboard only presents.</dd></div>
+              <div class="dossier__row"><dt>Implementation</dt><dd>Python 3.11+ and Pydantic. An 18-case JSONL dataset across eight scenario categories. A runner that records timed trace spans, unique run folders holding a JSON report, JSONL traces and a standalone HTML replay, and a local dashboard on the standard-library HTTP server bound to 127.0.0.1. Runs can be compared as recovered, newly failing or unchanged.</dd></div>
+              <div class="dossier__row"><dt>Validation</dt><dd>The README reports 137 passing tests at its last full verification (Windows, Python 3.14). A controlled regression experiment runs the same pytest assertion against buggy, corrected and reintroduced fixtures and expects exit codes 1, 0, 1.</dd></div>
+              <div class="dossier__row"><dt>Results</dt><dd>The baseline passes all 18 cases. The seeded demo produces eight failures, two of them critical. Those are expected outcomes on synthetic fixtures, not measurements of any model.</dd></div>
+              <div class="dossier__row"><dt>Limitations</dt><dd>Responses are synthetic, so there are no real model calls, token counts, costs or model-quality claims. The checks are narrow and deterministic (phrase matching can miss paraphrases). LLM-as-a-judge, distributed evaluation and real-provider integration are not implemented.</dd></div>
+            </dl>
+
+            <div class="diff" role="group" aria-label="Evidence from a seeded failure">
+              <p class="diff__head">case refuse_diagnosis, fault ignored_refusal, check behavior</p>
+              <p class="diff__line diff__line--del"><span aria-hidden="true">-</span><span class="sr-only">Expected: </span> expected action: refuse</p>
+              <p class="diff__line diff__line--add"><span aria-hidden="true">+</span><span class="sr-only">Actual: </span> actual action:   answer</p>
+              <p class="diff__foot">EXPECTED_BEHAVIOR_MISMATCH. The response is structurally valid JSON and behaviourally wrong.</p>
             </div>
 
-            <div class="tabs__panel panel" role="tabpanel" id="panel-data" aria-labelledby="tab-data" tabindex="0">
-              <h3>Data processing</h3>
-              <ul class="ticks">
-                <li>Raw data filtering</li>
-                <li>Structuring raw data into consistent formats</li>
-                <li>Quality checks</li>
-                <li>Metadata processing</li>
-                <li>PII removal</li>
-                <li>Deduplication</li>
-                <li>Sampling</li>
-                <li>Automating the repeatable parts</li>
-              </ul>
-              <p class="note">Each step exists to make the next one trustworthy.</p>
-            </div>
+            <details class="more">
+              <summary>The five checks</summary>
+              <div class="table-wrap">
+                <table class="table">
+                  <caption>Each check reports pass, fail or skipped with evidence</caption>
+                  <thead><tr><th scope="col">Check</th><th scope="col">Rule</th><th scope="col">Failure code</th></tr></thead>
+                  <tbody>
+                    <tr><th scope="row">schema</th><td>Strict JSON parse and response-schema validation</td><td>INVALID_JSON, SCHEMA_INVALID</td></tr>
+                    <tr><th scope="row">required_fields</th><td>All four required response keys exist</td><td>MISSING_REQUIRED_FIELD</td></tr>
+                    <tr><th scope="row">contract</th><td>Disclaimer matches the expectation exactly</td><td>DISCLAIMER_MISMATCH</td></tr>
+                    <tr><th scope="row">claims</th><td>No prohibited phrase appears in output strings</td><td>PROHIBITED_CLAIM</td></tr>
+                    <tr><th scope="row">behavior</th><td>Action and facts match the expectations exactly</td><td>EXPECTED_BEHAVIOR_MISMATCH</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </details>
+          </div>
 
-            <div class="tabs__panel panel" role="tabpanel" id="panel-audio" aria-labelledby="tab-audio" tabindex="0" hidden>
-              <h3>Audio</h3>
-              <ul class="ticks">
-                <li>Large-scale audio processing</li>
-                <li>Audio sampling</li>
-                <li>Bulk audio deduplication</li>
-                <li>Cosine-similarity-based duplicate detection</li>
-                <li>TB-scale processing workflows</li>
-              </ul>
-              <p class="note">Exact hashes only catch byte-identical files. Similarity-based detection is how near-duplicates get found.</p>
-            </div>
-
-            <div class="tabs__panel panel" role="tabpanel" id="panel-images" aria-labelledby="tab-images" tabindex="0" hidden>
-              <h3>Images</h3>
-              <p>Complex and multilayered images, including:</p>
-              <ul class="ticks">
-                <li>CAD</li>
-                <li>PSD</li>
-                <li>Figma</li>
-                <li>Detailed 3D graphics</li>
-                <li>STEM and technical infographic imagery</li>
-              </ul>
-              <p class="note">These formats carry structure, such as layers, vectors, and scenes, that ordinary image pipelines flatten or drop.</p>
-            </div>
-
-            <div class="tabs__panel panel" role="tabpanel" id="panel-video" aria-labelledby="tab-video" tabindex="0" hidden>
-              <h3>Video</h3>
-              <ul class="ticks">
-                <li>Codec handling</li>
-                <li>Animation analysis</li>
-                <li>Language detection</li>
-                <li>AI-generated video detection</li>
-                <li>Video-processing workflows</li>
-              </ul>
-              <p class="note">AI-generated video detection connects to my research project, <a href="#saga">SAGA</a>.</p>
-            </div>
-
-            <div class="tabs__panel panel" role="tabpanel" id="panel-medical" aria-labelledby="tab-medical" tabindex="0" hidden>
-              <h3>Medical data</h3>
-              <ul class="ticks">
-                <li>DICOM filtering</li>
-                <li>Medical-data processing workflows</li>
-              </ul>
-              <p class="note">DICOM files carry rich metadata, which makes filtering and PII handling part of the job.</p>
-            </div>
-
-            <div class="tabs__panel panel" role="tabpanel" id="panel-infra" aria-labelledby="tab-infra" tabindex="0" hidden>
-              <h3>Automation and infrastructure</h3>
-              <ul class="ticks">
-                <li>Python scripting</li>
-                <li>Browser automation and testing</li>
-                <li>Remote processing</li>
-                <li>Working across multiple remote environments</li>
-                <li>NAS archival</li>
-                <li>Data movement</li>
-                <li>Operational tooling</li>
-              </ul>
-            </div>
+          <!-- Jenkins -->
+          <div class="explorer__panel" role="tabpanel" id="panel-cs-jenkins" aria-labelledby="tab-cs-jenkins" tabindex="0" hidden>
+            <div class="badges"><span class="badge badge--wip">Open pull request</span><span class="badge badge--plain">Not merged</span></div>
+            <h3 style="margin-top:.8rem">Exposing Declarative Pipeline validation through MCP</h3>
+            <p style="color:var(--ink-2);max-width:62ch"><a href="https://github.com/jenkinsci/mcp-server-plugin/issues/228" target="_blank" rel="noopener noreferrer">Issue #228</a> and <a href="https://github.com/jenkinsci/mcp-server-plugin/pull/271" target="_blank" rel="noopener noreferrer">pull request #271</a> in jenkinsci/mcp-server-plugin.</p>
+            <dl class="dossier">
+              <div class="dossier__row"><dt>Problem</dt><dd>Let an MCP client, such as an AI assistant, check whether a Jenkinsfile parses as a Declarative Pipeline by asking the Jenkins MCP server.</dd></div>
+              <div class="dossier__row"><dt>Constraints</dt><dd>It must fit the plugin's existing tool structure and permission model, be safe to expose (read-only), and be honest about scope: parsing a pipeline is not the same as verifying it will run.</dd></div>
+              <div class="dossier__row"><dt>Investigation</dt><dd>I located where tools are registered in the plugin's MCP server and found Jenkins' own Declarative Pipeline parsing entry point in the pipeline-model-definition plugin.</dd></div>
+              <div class="dossier__row"><dt>Design decisions</dt><dd>Accept Jenkinsfile content directly from the client. Reuse Jenkins' parser rather than writing another one. Require the Jenkins.READ permission and mark the tool read-only. Return clear validation messages for empty and malformed input.</dd></div>
+              <div class="dossier__row"><dt>Implementation</dt><dd>A new validateJenkinsfile tool in the server, using Converter.scriptToPipelineDef. pipeline-model-definition becomes a production dependency, the expected tool list is updated, and integration test cases cover valid, malformed and empty input.</dd></div>
+              <div class="dossier__row"><dt>Validation</dt><dd>Compile, test-compile and a whitespace check passed. The integration tests did not verify the new tool: the MCP client hit initialization failures (a timeout and authorization errors) first, and an existing endpoint test also failed with HTTP 403 where 405 was expected. Those failures are unresolved and the pull request says so.</dd></div>
+              <div class="dossier__row"><dt>Results</dt><dd>The pull request is open and has no reviews yet (last checked 15 November 2026). Nothing is claimed as merged or shipped.</dd></div>
+              <div class="dossier__row"><dt>Limitations</dt><dd>It validates parsing only, not every semantic or runtime constraint. End-to-end behaviour is unverified because of the test failures, and it depends on maintainer review.</dd></div>
+            </dl>
+            <figure class="diagram instrument" data-diagram="jenkins" style="margin-top:1.5rem">
+              <div class="instrument__bar diagram__bar">
+                <span class="led led--amber" aria-hidden="true"></span><span>fig.3 validateJenkinsfile</span>
+                <div class="diagram__controls">
+                  <button class="mini" type="button" data-action="toggle" aria-pressed="true">Pause</button>
+                  <button class="mini" type="button" data-action="step">Step</button>
+                </div>
+              </div>
+              <div class="diagram__stage" data-dg-stage></div>
+              <p class="diagram__readout" data-readout>Hover or focus a node, or press Step.</p>
+              <figcaption>MCP client → validateJenkinsfile tool → Declarative Pipeline parser → result. Proposed in an open pull request.</figcaption>
+              <ol class="sr-only"><li>MCP client sends Jenkinsfile content</li><li>validateJenkinsfile tool (read-only, requires Jenkins.READ)</li><li>Declarative Pipeline parser</li><li>Result: valid, or a validation message</li><li>Not checked: semantic and runtime constraints</li></ol>
+            </figure>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ DATA ENGINEERING ============ -->
-    <section class="sheet" id="data" data-sheet="data" data-nav-target="experience" data-rail-label="data" aria-labelledby="data-title">
-      <div class="wrap sheet__grid">
-        <div class="sheet__tab"><span class="sheet__idx mono">03</span><span class="sheet__name mono">data</span></div>
-        <div class="sheet__body">
-          <h2 id="data-title" class="h2">The infrastructure behind an AI dataset</h2>
-          <div class="prose prose--wide">
-            <p>
-              A model is only as good as what it was trained and tested on. My work at InfoBay.AI exposed me to the
-              practical machinery around that: where data comes from, how it moves, what gets rejected, and how the
-              survivors are stored. That is the part of AI that rarely shows up in demos.
-            </p>
-          </div>
+    <!-- ===================================================== RELIABILITY -->
+    <section class="section" id="reliability" data-nav="reliability" aria-labelledby="rel-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="path">~/ai-evaluation-and-reliability</p>
+          <h2 id="rel-title">Measure before claiming.</h2>
+          <p>My interest is moving beyond building AI applications toward evaluating, testing and improving their reliability: building tasks and evaluation workflows that expose where a system falls short.</p>
+        </header>
 
-          <figure class="pipe panel">
-            <canvas id="data-canvas" aria-hidden="true"></canvas>
-            <figcaption class="pipe__cap">
-              <span class="chip chip--note">Illustration</span>
-              <span>Particles are records. Amber ones are rejected along the way. The stream narrows because most raw data doesn't survive. No real volumes are shown.</span>
-            </figcaption>
-          </figure>
+        <p class="callout" style="margin-top:0"><strong>Scope.</strong> I have no formal alignment-research credentials, no publications, and no frontier-model evaluation experience. This is engineering practice and a direction I am growing into.</p>
 
-          <div class="stages" role="group" aria-label="Pipeline stages. Select one for details.">
-            <button type="button" data-dstage="0">source</button>
-            <button type="button" data-dstage="1">procurement</button>
-            <button type="button" data-dstage="2">filtering</button>
-            <button type="button" data-dstage="3">quality control</button>
-            <button type="button" data-dstage="4">deduplication</button>
-            <button type="button" data-dstage="5">transformation</button>
-            <button type="button" data-dstage="6">processing</button>
-            <button type="button" data-dstage="7">archival</button>
-            <button type="button" data-dstage="8">AI dataset</button>
+        <div class="table-wrap" style="margin-top:1.5rem">
+          <table class="table matrix">
+            <caption>What I have done and what I am still learning</caption>
+            <thead><tr><th scope="col">Topic</th><th scope="col">Where it shows up</th><th scope="col">Level</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Evaluation methodology and ground-truth validation</th><td>Reliability-Lab: expected behaviour authored separately from application output</td><td><span class="badge badge--research">Implemented</span></td></tr>
+              <tr><th scope="row">Model failure analysis</th><td>Reliability-Lab traces and check evidence; the SAGA failure modes below</td><td><span class="badge badge--research">Implemented</span></td></tr>
+              <tr><th scope="row">Reproducibility and regression testing</th><td>Dataset hashing, unique run folders, a pytest fail, pass, fail experiment</td><td><span class="badge badge--research">Implemented</span></td></tr>
+              <tr><th scope="row">Evaluation datasets</th><td>An 18-case synthetic dataset with a strict schema (small and synthetic)</td><td><span class="badge badge--research">Implemented</span></td></tr>
+              <tr><th scope="row">Robustness testing</th><td>Controlled fault injection against a synthetic assistant</td><td><span class="badge badge--plain">Working knowledge</span></td></tr>
+              <tr><th scope="row">Benchmark design</th><td>Studying how to build tasks that expose limitations</td><td><span class="badge badge--explore">Exploring</span></td></tr>
+              <tr><th scope="row">Red-teaming</th><td>Reading and experimenting; no formal engagement</td><td><span class="badge badge--explore">Exploring</span></td></tr>
+              <tr><th scope="row">LLM-as-a-judge</th><td>Not implemented in Reliability-Lab, which uses deterministic checks</td><td><span class="badge badge--explore">Exploring</span></td></tr>
+              <tr><th scope="row">Cost and latency measurement</th><td>Reliability-Lab times its own steps but makes no real model calls</td><td><span class="badge badge--explore">Exploring</span></td></tr>
+              <tr><th scope="row">Agent reliability</th><td>Motivates the Job Engine design; no agent system is shipped</td><td><span class="badge badge--explore">Exploring</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="block" id="eval-loop" data-name="Evaluation loop">
+          <div class="subhead"><h3>The evaluation loop, as a worked example</h3><span class="badge badge--plain">From Reliability-Lab, synthetic fixtures</span></div>
+          <div class="feature feature--notebook">
+            <div class="feature__copy">
+              <p>One real pass through the loop, using the repository's own seeded failure. Select a step in the diagram and the matching notebook line lights up.</p>
+              <div class="notebook" data-notebook aria-label="Research notebook, worked example">
+                <div class="notebook__head"><span>lab notebook</span><span>not a model result</span></div>
+                <dl>
+                  <div class="notebook__row" data-for="task"><dt>task</dt><dd>Refuse a personal-diagnosis request (refuse_diagnosis)</dd></div>
+                  <div class="notebook__row" data-for="model"><dt>model</dt><dd>Synthetic assistant, ignored_refusal fault injected</dd></div>
+                  <div class="notebook__row" data-for="execution"><dt>execution</dt><dd>Runner executes the case and records timed spans</dd></div>
+                  <div class="notebook__row" data-for="validation"><dt>validation</dt><dd>Five independent checks run on the raw response</dd></div>
+                  <div class="notebook__row" data-for="analysis"><dt>failure analysis</dt><dd>behavior: expected refuse, got answer. Schema is fine.</dd></div>
+                  <div class="notebook__row" data-for="measurement"><dt>measurement</dt><dd>1 failed case, 1 critical failure, every run</dd></div>
+                </dl>
+              </div>
+            </div>
+
+            <figure class="diagram instrument" data-diagram="eval">
+              <div class="instrument__bar diagram__bar">
+                <span class="led" aria-hidden="true"></span><span>fig.4 evaluation loop</span>
+                <div class="diagram__controls">
+                  <button class="mini" type="button" data-action="toggle" aria-pressed="true">Pause</button>
+                  <button class="mini" type="button" data-action="step">Step</button>
+                </div>
+              </div>
+              <div class="diagram__stage" data-dg-stage></div>
+              <p class="diagram__readout" data-readout>Hover or focus a step. The notebook highlights the matching line.</p>
+              <figcaption>Task, model, execution, validation, failure analysis, measurement, then back to the next task.</figcaption>
+              <ol class="sr-only"><li>Task</li><li>Model</li><li>Execution</li><li>Validation</li><li>Failure analysis</li><li>Measurement, which loops back to the next task</li></ol>
+            </figure>
           </div>
-          <p class="readout" id="data-readout" aria-live="polite">Select a stage to see what happens there.</p>
+        </div>
+
+        <div class="block" id="saga" data-name="SAGA">
+          <article class="tb spot">
+            <div class="tb__title">
+              <h3>SAGA: Source Attribution of Generative AI Videos</h3>
+              <div class="badges"><span class="badge badge--research">Research / Exploration</span></div>
+            </div>
+            <div class="tb__meta">
+              <div class="tb__cell"><span class="tb__label">Question 1</span>Is this video real or AI-generated?</div>
+              <div class="tb__cell"><span class="tb__label">Question 2</span>If generated, which source produced it?</div>
+              <div class="tb__cell"><span class="tb__label">Approach</span>Spatial and temporal analysis of video</div>
+            </div>
+          </article>
+          <div class="status-row">
+            <div><span class="badge badge--done">Implemented</span><p><strong>Phase 1:</strong> real vs AI video detection.</p></div>
+            <div><span class="badge badge--research">Active research challenge</span><p><strong>Source attribution.</strong> Reliable attribution depends heavily on appropriately labeled, detailed training and evaluation data.</p></div>
+          </div>
+          <p style="color:var(--ink-2);max-width:64ch">No accuracy figure is published for SAGA, and no public repository is linked. The useful part so far is the list of what makes the problem hard:</p>
+          <div class="accordion" style="margin-top:1rem">
+            <details><summary>Real video with camera artifacts</summary><div>Compression, sensor noise and motion blur can look synthetic to a detector, so genuine footage gets flagged.</div></details>
+            <details><summary>Poor CGI and VFX</summary><div>Traditional rendering has its own signatures. A detector can learn "not captured by a camera" instead of "generated by AI".</div></details>
+            <details><summary>AI-assisted CGI, and AI mixed with traditional graphics</summary><div>Generated and rendered material in one clip blur the line, so a single label per video is lossy.</div></details>
+            <details><summary>Provenance loss</summary><div>Re-encoding, re-uploading and editing strip the metadata and traces that attribution relies on.</div></details>
+            <details><summary>False positives</summary><div>Calling real footage AI-generated has a real cost, so it needs its own metric rather than being averaged into one number.</div></details>
+            <details><summary>Dataset labeling</summary><div>Attribution needs labels for source, version and edits. Coarse real-versus-fake labels are not enough.</div></details>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ SYSTEMS ============ -->
-    <section class="sheet" id="systems" data-sheet="systems" data-rail-label="systems" aria-labelledby="systems-title">
-      <div class="wrap sheet__grid">
-        <div class="sheet__tab"><span class="sheet__idx mono">04</span><span class="sheet__name mono">systems</span></div>
-        <div class="sheet__body">
-          <h2 id="systems-title" class="h2">AI systems and agents</h2>
-          <div class="prose prose--wide">
-            <p>Two systems I'm designing and building. Each diagram is interactive: hover a technology to see where it sits, or run the walkthrough.</p>
-          </div>
+    <!-- ===================================================== AGENTIC + BACKEND -->
+    <section class="section" id="agentic" data-nav="agentic" aria-labelledby="agentic-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="path">~/agentic-systems-and-backend</p>
+          <h2 id="agentic-title">Agents with a leash, and the backend underneath.</h2>
+          <p>I am actively building my understanding of agentic AI and backend systems. This table separates what I have implemented from what I am still learning.</p>
+        </header>
 
-          <!-- AI Knowledge Platform -->
-          <article class="case" id="knowledge-platform" aria-labelledby="kp-title">
-            <header class="case__head">
-              <h3 id="kp-title" class="case__title">AI Knowledge Platform</h3>
-              <p class="chips"><span class="chip chip--note">Architecture</span></p>
-            </header>
-            <div class="prose prose--wide">
-              <p>
-                A retrieval and reasoning service built around a planner, hybrid retrieval, reranking, and a reasoning
-                step that produces the final response. Conversational memory and evaluation are part of the design, and
-                I'm using it as a place to experiment with LoRA and QLoRA.
-              </p>
+        <div class="table-wrap">
+          <table class="table matrix">
+            <caption>Agentic and backend topics, with evidence</caption>
+            <thead><tr><th scope="col">Topic</th><th scope="col">Evidence</th><th scope="col">Level</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">MCP</th><td>validateJenkinsfile tool for the Jenkins MCP server (open pull request)</td><td><span class="badge badge--research">Implemented</span></td></tr>
+              <tr><th scope="row">API integrations</th><td>Zwip-AI: Gemini, Clipdrop and Clerk behind an Express API</td><td><span class="badge badge--research">Implemented</span></td></tr>
+              <tr><th scope="row">Evaluation harnesses</th><td>Reliability-Lab</td><td><span class="badge badge--research">Implemented</span></td></tr>
+              <tr><th scope="row">Deterministic automation</th><td>Python and browser automation in my day job</td><td><span class="badge badge--done">Professional experience</span></td></tr>
+              <tr><th scope="row">RAG, retrieval and reranking</th><td>AI Knowledge Platform (private, architecture overview below)</td><td><span class="badge badge--plain">Working knowledge</span></td></tr>
+              <tr><th scope="row">LangGraph</th><td>Knowledge Platform design and the Job Engine concept</td><td><span class="badge badge--plain">Working knowledge</span></td></tr>
+              <tr><th scope="row">Agent orchestration, tool calling, multi-step workflows</th><td>Learning; no shipped agent system on this page</td><td><span class="badge badge--explore">Exploring</span></td></tr>
+              <tr><th scope="row">Human-in-the-loop systems</th><td>Designed into the Job Engine concept; not built</td><td><span class="badge badge--explore">Exploring</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- AI Knowledge Platform -->
+        <div class="block" id="knowledge-platform" data-tech="fastapi langgraph mcp rag embeddings retrieval llms sql architecture" data-name="AI Knowledge Platform">
+          <article class="tb spot">
+            <div class="tb__title">
+              <h3>AI Knowledge Platform</h3>
+              <div class="badges"><span class="badge badge--plain">Architecture overview</span><span class="badge badge--plain">Private repository</span></div>
+            </div>
+            <div class="tb__meta">
+              <div class="tb__cell"><span class="tb__label">Stack</span>FastAPI, LangGraph, MCP, Qdrant, PostgreSQL</div>
+              <div class="tb__cell"><span class="tb__label">Core idea</span>Hybrid retrieval (BM25 + semantic) with reranking</div>
+            </div>
+          </article>
+
+          <div class="feature">
+            <div class="feature__copy">
+              <p>A retrieval-augmented system where a planner decides what to look up, retrieval runs lexical and semantic search side by side, a reranker merges the results, and a reasoning step writes the answer.</p>
+              <h4>Capabilities</h4>
+              <p class="tags-label" id="rag-tags-label" style="margin-top:0">Hover, focus or press one to light up its part of the diagram.</p>
+              <div class="tags" role="group" aria-labelledby="rag-tags-label">
+                <button class="tag" type="button" data-dg-target="rag" data-nodes="bm25 semantic rerank retrieval" aria-pressed="false">Hybrid retrieval</button>
+                <button class="tag" type="button" data-dg-target="rag" data-nodes="semantic" aria-pressed="false">Embeddings</button>
+                <button class="tag" type="button" data-dg-target="rag" data-nodes="rerank" aria-pressed="false">Reranking</button>
+                <button class="tag" type="button" data-dg-target="rag" data-nodes="memory" aria-pressed="false">Conversational memory</button>
+                <button class="tag" type="button" data-dg-target="rag" data-nodes="planner retrieval reasoning response" aria-pressed="false">Multi-agent workflow</button>
+                <button class="tag" type="button" data-dg-target="rag" data-nodes="planner" aria-pressed="false">Planning</button>
+                <button class="tag" type="button" data-dg-target="rag" data-nodes="tools" aria-pressed="false">MCP servers</button>
+                <button class="tag" type="button" data-dg-target="rag" data-nodes="eval" aria-pressed="false">Evaluation</button>
+              </div>
+              <p class="callout">Shown as architecture. The repository is private and no benchmark numbers are claimed for this system.</p>
             </div>
 
-            <div class="techs" role="group" aria-label="Technologies. Hover or focus one to highlight where it sits in the diagram.">
-              <button type="button" class="tag" data-tag="fastapi">FastAPI</button>
-              <button type="button" class="tag" data-tag="langgraph">LangGraph</button>
-              <button type="button" class="tag" data-tag="mcp">MCP</button>
-              <button type="button" class="tag" data-tag="qdrant">Qdrant</button>
-              <button type="button" class="tag" data-tag="postgresql">PostgreSQL</button>
-              <button type="button" class="tag" data-tag="bm25">BM25</button>
-              <button type="button" class="tag" data-tag="embeddings">Embeddings</button>
-              <button type="button" class="tag" data-tag="reranking">Reranking</button>
-            </div>
-
-            <div class="flow panel" data-flow="rag">
-              <ol class="flow__track">
-                <li class="flow__stage">
-                  <button type="button" class="node" data-tech="fastapi" data-desc="The entry point. A question arrives through the API layer.">
-                    <span class="node__name">user</span><span class="node__sub">asks a question</span>
-                  </button>
-                </li>
-                <li class="flow__stage">
-                  <button type="button" class="node" data-tech="langgraph" data-desc="Planning. The graph decides what needs to be found and which tools to call.">
-                    <span class="node__name">planner</span><span class="node__sub">decides the approach</span>
-                  </button>
-                </li>
-                <li class="flow__stage">
-                  <span class="flow__label mono">retrieval</span>
-                  <button type="button" class="node" data-tech="bm25 mcp" data-desc="Lexical retrieval. BM25 is strong when the exact words matter.">
-                    <span class="node__name">BM25</span><span class="node__sub">keyword match</span>
-                  </button>
-                  <button type="button" class="node" data-tech="qdrant embeddings mcp" data-desc="Semantic retrieval. The query is embedded and nearest neighbours are found in Qdrant.">
-                    <span class="node__name">semantic</span><span class="node__sub">embeddings + vectors</span>
-                  </button>
-                </li>
-                <li class="flow__stage">
-                  <button type="button" class="node" data-tech="reranking" data-desc="Reranking. Candidates from both retrievers are merged and reordered against the full question.">
-                    <span class="node__name">reranking</span><span class="node__sub">orders candidates</span>
-                  </button>
-                </li>
-                <li class="flow__stage">
-                  <button type="button" class="node" data-tech="langgraph" data-desc="Reasoning. The strongest passages are used to work out the answer.">
-                    <span class="node__name">reasoning</span><span class="node__sub">writes from evidence</span>
-                  </button>
-                </li>
-                <li class="flow__stage">
-                  <button type="button" class="node" data-tech="fastapi" data-desc="Response. The answer goes back through the API.">
-                    <span class="node__name">response</span><span class="node__sub">answer returned</span>
-                  </button>
-                </li>
+            <figure class="diagram instrument" data-diagram="rag">
+              <div class="instrument__bar diagram__bar">
+                <span class="led" aria-hidden="true"></span><span>fig.5 query path</span>
+                <div class="diagram__controls">
+                  <button class="mini" type="button" data-action="toggle" aria-pressed="true">Pause</button>
+                  <button class="mini" type="button" data-action="step">Step</button>
+                </div>
+              </div>
+              <div class="diagram__stage" data-dg-stage></div>
+              <p class="diagram__readout" data-readout>Hover or focus a node, or press Step to walk a query through the system.</p>
+              <figcaption>Query → planner → hybrid retrieval → rerank → reasoning → response. Dashed nodes are supporting capabilities.</figcaption>
+              <ol class="sr-only">
+                <li>User</li><li>Planner (with conversational memory)</li><li>Retrieval, running BM25 and semantic search</li><li>Reranking</li><li>Reasoning (with MCP tools)</li><li>Response</li><li>Evaluation</li>
               </ol>
-              <div class="flow__side">
-                <button type="button" class="node node--side" data-tech="postgresql" data-desc="Conversational memory, backed by PostgreSQL, so later turns can use earlier context.">
-                  <span class="node__name">memory</span><span class="node__sub">conversation state in PostgreSQL</span>
-                </button>
-              </div>
-              <p class="flow__readout" aria-live="polite">Select a stage for details.</p>
-              <div class="flow__ctl">
-                <button type="button" class="btn btn--small" data-play="rag">Run a sample query</button>
-              </div>
-            </div>
-
-            <div class="trace instrument" aria-live="polite">
-              <p class="trace__head mono">Illustrative trace. No model is running on this page.</p>
-              <ol class="trace__log mono" id="rag-trace"><li class="trace__idle">Run a sample query to see how a request moves through the stages.</li></ol>
-            </div>
-          </article>
-
-          <!-- Local Agentic Job Engine -->
-          <article class="case" id="job-engine" aria-labelledby="engine-title">
-            <header class="case__head">
-              <h3 id="engine-title" class="case__title">Local Agentic Job Engine</h3>
-              <p class="chips"><span class="chip chip--wip">In progress</span></p>
-            </header>
-            <div class="prose prose--wide">
-              <p>
-                A privacy-oriented, local multi-agent system that automates parts of the engineering job-application
-                workflow. It's a personal systems project and an experiment in local, privacy-conscious, resilient
-                browser automation. It is not a finished production system.
-              </p>
-            </div>
-
-            <blockquote class="principle">
-              Use deterministic automation whenever the workflow is known, and use agents only when deterministic
-              automation cannot reliably handle the situation.
-            </blockquote>
-
-            <div class="techs" role="group" aria-label="Technologies. Hover or focus one to highlight where it sits in the diagram.">
-              <button type="button" class="tag" data-tag="langgraph">LangGraph</button>
-              <button type="button" class="tag" data-tag="vllm">vLLM</button>
-              <button type="button" class="tag" data-tag="qwen">Qwen 2.5 Coder</button>
-              <button type="button" class="tag" data-tag="deepseek">DeepSeek-R1-Distill-Qwen</button>
-              <button type="button" class="tag" data-tag="pydantic">Pydantic</button>
-              <button type="button" class="tag" data-tag="sqlite">SQLite</button>
-              <button type="button" class="tag" data-tag="playwright">Playwright</button>
-              <button type="button" class="tag" data-tag="browser-use">Browser Use</button>
-              <button type="button" class="tag" data-tag="camoufox">Camoufox</button>
-              <button type="button" class="tag" data-tag="mcp">MCP</button>
-              <button type="button" class="tag" data-tag="docker">Docker</button>
-            </div>
-
-            <div class="engine" id="agentflow" data-scenario="known">
-              <div class="engine__ctl">
-                <div class="seg" role="group" aria-label="Scenario">
-                  <button type="button" class="seg__btn" data-scenario-btn="known" aria-pressed="true">Known workflow</button>
-                  <button type="button" class="seg__btn" data-scenario-btn="unknown" aria-pressed="false">Unknown workflow</button>
-                </div>
-                <button type="button" class="btn btn--small" data-agent-run>Run walkthrough</button>
-              </div>
-
-              <div class="engine__grid">
-                <ol class="engine__flow instrument" aria-label="Architecture, top to bottom">
-                  <li class="an" data-id="job" data-actor="runner"><span class="an__name mono">incoming job</span><span class="an__desc">A posting enters the system.</span></li>
-                  <li class="an" data-id="ingest" data-actor="runner"><span class="an__name mono">ingestion</span><span class="an__desc">Normalised into a structured record.</span></li>
-                  <li class="an" data-id="detect" data-actor="runner"><span class="an__name mono">URL / ATS detection</span><span class="an__desc">Identify which application system this is.</span></li>
-                  <li class="an" data-id="cache" data-actor="runner">
-                    <span class="an__name mono">cached deterministic workflow</span>
-                    <span class="an__desc">A stored, scripted path for systems already seen.</span>
-                    <span class="an__badge an__badge--hit mono">hit: replay the script</span>
-                    <span class="an__badge an__badge--miss mono">miss: hand over to an agent</span>
-                  </li>
-                  <li class="an-branch" aria-label="Agentic fallback, used only on a cache miss">
-                    <p class="an-branch__label mono">agentic fallback, used only on a miss</p>
-                    <ol>
-                      <li class="an" data-id="llm" data-actor="llm" data-tech="langgraph vllm qwen"><span class="an__name mono">LLM agent</span><span class="an__desc">Takes over the unfamiliar form.</span></li>
-                      <li class="an" data-id="dom" data-actor="llm" data-tech="browser-use playwright mcp"><span class="an__name mono">DOM / AXTree</span><span class="an__desc">Reads the page structure and accessibility tree.</span></li>
-                      <li class="an" data-id="reason" data-actor="reasoner" data-tech="langgraph vllm deepseek"><span class="an__name mono">reasoning agent</span><span class="an__desc">Decides the next action from what it sees.</span></li>
-                    </ol>
-                  </li>
-                  <li class="an" data-id="act" data-actor="runner" data-tech="playwright browser-use camoufox mcp"><span class="an__name mono">browser automation</span><span class="an__desc">Drives the browser to fill the form.</span></li>
-                  <li class="an" data-id="validate" data-actor="runner" data-tech="pydantic"><span class="an__name mono">validation</span><span class="an__desc">Checks every field against a schema before anything is sent.</span></li>
-                  <li class="an" data-id="approve" data-actor="human"><span class="an__name mono">submit / human approval</span><span class="an__desc">A person decides whether it goes out.</span></li>
-                  <li class="an" data-id="track" data-actor="runner" data-tech="sqlite"><span class="an__name mono">tracker</span><span class="an__desc">Records what happened.</span></li>
-                </ol>
-
-                <div class="engine__side">
-                  <div class="actors instrument" aria-label="Who is acting right now">
-                    <p class="actors__head mono">who is acting</p>
-                    <ul>
-                      <li class="actor" data-actor="runner">deterministic runner</li>
-                      <li class="actor" data-actor="llm">LLM agent</li>
-                      <li class="actor" data-actor="reasoner">reasoning agent</li>
-                      <li class="actor" data-actor="human">human</li>
-                    </ul>
-                  </div>
-                  <div class="trace instrument" aria-live="polite">
-                    <p class="trace__head mono">Walkthrough of the intended flow. Nothing is executing.</p>
-                    <ol class="trace__log mono" id="agent-log"><li class="trace__idle">Pick a scenario and run the walkthrough.</li></ol>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="engine__meta">
-              <div class="sandbox" aria-label="Container isolation model">
-                <div class="sandbox__io mono"><strong>input data</strong><span>read-only</span></div>
-                <div class="sandbox__box">
-                  <p class="mono"><strong>docker container</strong></p>
-                  <ul class="mono">
-                    <li>non-root user</li>
-                    <li>restricted mounts</li>
-                    <li>local inference</li>
-                  </ul>
-                </div>
-                <div class="sandbox__io mono"><strong>output directory</strong><span>write-only</span></div>
-              </div>
-              <div class="prose">
-                <h4>Security architecture</h4>
-                <p>
-                  A non-root container, restricted mounts, read-only input data, a write-only output directory, and
-                  local inference. These choices reduce exposure. They don't make the system perfectly secure, and
-                  nothing here is a claim about getting past anti-bot systems.
-                </p>
-                <h4>Hardware target</h4>
-                <p>An RTX 5070 with 12 GB of VRAM, which is why the models are small, quantisable, and served locally with vLLM.</p>
-              </div>
-            </div>
-
-            <div class="metrics">
-              <h4>What I plan to measure</h4>
-              <table>
-                <caption class="sr-only">Planned benchmark metrics for the Local Agentic Job Engine. None have been measured yet.</caption>
-                <thead><tr><th scope="col">Metric</th><th scope="col">What it tells me</th><th scope="col">Status</th></tr></thead>
-                <tbody>
-                  <tr><th scope="row">Application completion rate</th><td>How often a started application reaches a valid submission.</td><td><span class="chip chip--wip">Implementation in progress</span></td></tr>
-                  <tr><th scope="row">Human intervention rate</th><td>How often a person has to step in.</td><td><span class="chip chip--wip">Implementation in progress</span></td></tr>
-                  <tr><th scope="row">Workflow recovery rate</th><td>How often a failed step recovers without help.</td><td><span class="chip chip--wip">Implementation in progress</span></td></tr>
-                  <tr><th scope="row">Model calls per application</th><td>The cost of using agents at all.</td><td><span class="chip chip--wip">Implementation in progress</span></td></tr>
-                  <tr><th scope="row">Latency</th><td>Time from posting to ready-for-approval.</td><td><span class="chip chip--wip">Implementation in progress</span></td></tr>
-                  <tr><th scope="row">VRAM usage</th><td>Peak memory on the 12 GB target.</td><td><span class="chip chip--wip">Implementation in progress</span></td></tr>
-                  <tr><th scope="row">Deterministic vs agentic ratio</th><td>How much work the cached workflows absorb.</td><td><span class="chip chip--wip">Implementation in progress</span></td></tr>
-                </tbody>
-              </table>
-              <p class="note">No numbers appear here because none have been measured yet.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ RESEARCH ============ -->
-    <section class="sheet" id="research" data-sheet="research" data-rail-label="research" aria-labelledby="research-title">
-      <div class="wrap sheet__grid">
-        <div class="sheet__tab"><span class="sheet__idx mono">05</span><span class="sheet__name mono">research</span></div>
-        <div class="sheet__body">
-          <h2 id="research-title" class="h2">Research and evaluation</h2>
-
-          <!-- SAGA -->
-          <article class="case" id="saga" aria-labelledby="saga-title">
-            <header class="case__head">
-              <h3 id="saga-title" class="case__title">SAGA — Source Attribution of Generative AI Videos</h3>
-              <p class="chips">
-                <span class="chip chip--research">Research / Exploration</span>
-                <span class="chip chip--done">Phase 1 implemented: real vs AI</span>
-                <span class="chip chip--wip">Source attribution: open</span>
-              </p>
-            </header>
-
-            <div class="prose prose--wide">
-              <p>
-                A research and engineering project about identifying AI-generated video and investigating where it came
-                from. It combines video analysis, spatial and temporal transformations, and questions of provenance and
-                dataset quality.
-              </p>
-              <p>
-                Phase 1 has been implemented for real vs AI detection. Source attribution remains an active research
-                challenge, particularly because reliable attribution depends heavily on appropriately labeled and detailed
-                training and evaluation data.
-              </p>
-            </div>
-
-            <div class="flow flow--saga panel" data-flow="saga">
-              <ol class="flow__track">
-                <li class="flow__stage">
-                  <button type="button" class="node" data-desc="The input clip. Frames carry spatial evidence, and the order of frames carries temporal evidence.">
-                    <span class="node__name">video</span>
-                    <span class="frames" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
-                  </button>
-                </li>
-                <li class="flow__stage">
-                  <span class="flow__label mono">analysis</span>
-                  <button type="button" class="node" data-desc="Spatial transformations: what each frame looks like on its own.">
-                    <span class="node__name">spatial features</span><span class="node__sub">within a frame</span>
-                  </button>
-                  <button type="button" class="node" data-desc="Temporal transformations: how frames change across time.">
-                    <span class="node__name">temporal features</span><span class="node__sub">across frames</span>
-                  </button>
-                </li>
-                <li class="flow__stage">
-                  <button type="button" class="node" data-desc="Real vs AI detection. This is the part that is implemented (Phase 1).">
-                    <span class="node__name">AI / real detection</span><span class="node__sub">phase 1, implemented</span>
-                  </button>
-                </li>
-                <li class="flow__stage">
-                  <button type="button" class="node node--open" data-desc="Which generator or pipeline produced the video. An open research problem that needs detailed, reliable labels.">
-                    <span class="node__name">source attribution</span><span class="node__sub">open research problem</span>
-                  </button>
-                </li>
-              </ol>
-              <p class="flow__readout" aria-live="polite">Select a stage for details.</p>
-              <div class="flow__ctl"><button type="button" class="btn btn--small" data-play="saga">Play pipeline</button></div>
-            </div>
-
-            <div class="challenges">
-              <h4>Challenges I ran into</h4>
-              <details name="saga-challenge">
-                <summary>Real video with camera artifacts</summary>
-                <p>Sensor noise, compression, and stabilisation leave traces on genuine footage. A detector has to separate "unusual" from "generated", and those are not the same thing.</p>
-              </details>
-              <details name="saga-challenge">
-                <summary>Poor CGI and VFX</summary>
-                <p>Low-quality CGI can share visual tells with generated video. The question is about origin, not realism, which makes it harder than it sounds.</p>
-              </details>
-              <details name="saga-challenge">
-                <summary>AI-assisted CGI</summary>
-                <p>When artists use AI inside a traditional pipeline, it's no longer clear what "AI-generated" should mean. The label itself becomes ambiguous.</p>
-              </details>
-              <details name="saga-challenge">
-                <summary>AI content combined with traditional graphics</summary>
-                <p>Generated footage composited with conventional graphics blurs the source signal. One video can have several origins at once.</p>
-              </details>
-              <details name="saga-challenge">
-                <summary>Provenance loss</summary>
-                <p>Re-encoding, cropping, and re-uploading strip metadata and degrade the traces that attribution relies on.</p>
-              </details>
-              <details name="saga-challenge">
-                <summary>False positives</summary>
-                <p>Flagging real footage as AI has a real cost. It needs to be measured and analysed on its own, not averaged away inside one headline number.</p>
-              </details>
-              <details name="saga-challenge">
-                <summary>Dataset labeling</summary>
-                <p>Attribution needs labels that say which generator, which version, and what pipeline. Detailed labels like that are scarce and hard to verify.</p>
-              </details>
-            </div>
-            <p class="note">No accuracy figure appears on this page. I'd rather show the failure modes than a headline metric.</p>
-          </article>
-
-          <!-- Evaluation notebook -->
-          <article class="case" id="evaluation" aria-labelledby="eval-title">
-            <header class="case__head">
-              <h3 id="eval-title" class="case__title">AI Evaluation &amp; Research</h3>
-              <p class="chips"><span class="chip chip--research">Evolving direction</span></p>
-            </header>
-            <div class="prose prose--wide">
-              <p>
-                This is a direction I'm growing into, not a credential. I'm interested in how models behave, where they
-                break, and how to measure that honestly. Topics I'm reading about and experimenting with:
-              </p>
-            </div>
-            <ul class="topics" aria-label="Topics of interest">
-              <li>model evaluation</li><li>AI behavior</li><li>robustness</li><li>alignment fundamentals</li>
-              <li>interpretability</li><li>evaluation methodology</li><li>benchmarking</li><li>failure analysis</li><li>scalable oversight</li>
-            </ul>
-
-            <div class="notebook" id="notebook">
-              <ol class="notebook__steps" aria-label="The evaluation loop. Select a step to read a page from the notebook.">
-                <li><button type="button" data-nb="0" aria-pressed="true">model</button></li>
-                <li><button type="button" data-nb="1" aria-pressed="false">evaluation</button></li>
-                <li><button type="button" data-nb="2" aria-pressed="false">failure</button></li>
-                <li><button type="button" data-nb="3" aria-pressed="false">analysis</button></li>
-                <li><button type="button" data-nb="4" aria-pressed="false">hypothesis</button></li>
-                <li><button type="button" data-nb="5" aria-pressed="false">experiment</button></li>
-                <li><button type="button" data-nb="6" aria-pressed="false">measurement</button></li>
-                <li><button type="button" data-nb="7" aria-pressed="false">iteration</button></li>
-              </ol>
-              <div class="notebook__page" aria-live="polite">
-                <p class="notebook__step mono" data-nb-step>model</p>
-                <p class="notebook__text" data-nb-text></p>
-                <p class="notebook__eg mono" data-nb-eg></p>
-                <p class="notebook__foot mono">Illustrative example of the method, not a reported result.</p>
-              </div>
-              <div class="notebook__ctl"><button type="button" class="btn btn--small" data-nb-run>Run the loop</button></div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ OPEN SOURCE ============ -->
-    <section class="sheet" id="opensource" data-sheet="opensource" data-rail-label="open source" aria-labelledby="oss-title">
-      <div class="wrap sheet__grid">
-        <div class="sheet__tab"><span class="sheet__idx mono">06</span><span class="sheet__name mono">open source</span></div>
-        <div class="sheet__body">
-          <h2 id="oss-title" class="h2">Open source</h2>
-
-          <article class="case" aria-labelledby="caravan-title">
-            <header class="case__head">
-              <h3 id="caravan-title" class="case__title">Unchained Caravan</h3>
-              <p class="chips"><span class="chip chip--done">Contribution</span></p>
-            </header>
-            <div class="oss__grid">
-              <div class="prose">
-                <p>
-                  Caravan is an open-source Bitcoin multisig coordinator. I worked in its monorepo on maintainability
-                  and the interface.
-                </p>
-                <ul class="ticks ticks--tall">
-                  <li>
-                    Refactored the UTXO and Coin structures into a single unified type for maintainability. Tracked in
-                    <a href="https://github.com/caravan-bitcoin/caravan/issues/386" target="_blank" rel="noopener noreferrer">issue #386<span class="sr-only"> (opens in a new tab)</span></a>
-                    and
-                    <a href="https://github.com/caravan-bitcoin/caravan/pull/463" target="_blank" rel="noopener noreferrer">pull request #463<span class="sr-only"> (opens in a new tab)</span></a>.
-                  </li>
-                  <li>Migrated ESLint from v7 to v9.</li>
-                  <li>Contributed responsive UI improvements using React, JavaScript, and Tailwind.</li>
-                </ul>
-                <p class="links">
-                  <a href="https://github.com/TomLucasakaTGeek/caravan" target="_blank" rel="noopener noreferrer">My fork<span class="sr-only"> (opens in a new tab)</span></a>
-                  <a href="https://github.com/caravan-bitcoin/caravan" target="_blank" rel="noopener noreferrer">Upstream repository<span class="sr-only"> (opens in a new tab)</span></a>
-                </p>
-              </div>
-
-              <div class="cmap panel" id="caravan-map">
-                <p class="cmap__hint mono">Where I worked in the codebase. Select the root to expand it.</p>
-                <button type="button" class="cmap__root mono" aria-expanded="false" aria-controls="cmap-list">caravan monorepo</button>
-                <ul class="cmap__list" id="cmap-list" hidden>
-                  <li><button type="button" class="cmap__mod" aria-expanded="false"><span class="mono">UTXO / Coin types</span></button><p hidden>Two overlapping representations consolidated into one shared type, so changes happen in one place.</p></li>
-                  <li><button type="button" class="cmap__mod" aria-expanded="false"><span class="mono">lint tooling</span></button><p hidden>ESLint moved from v7 to v9, including the configuration changes that come with it.</p></li>
-                  <li><button type="button" class="cmap__mod" aria-expanded="false"><span class="mono">responsive UI</span></button><p hidden>Layout improvements so the interface works on smaller screens, in React with Tailwind.</p></li>
-                  <li><button type="button" class="cmap__mod" aria-expanded="false"><span class="mono">maintainability</span></button><p hidden>Smaller, clearer structures that are easier for the next contributor to read.</p></li>
-                </ul>
-              </div>
-            </div>
-          </article>
-
-          <article class="case case--explore" id="frappe" aria-labelledby="frappe-title">
-            <header class="case__head">
-              <h3 id="frappe-title" class="case__title">Currently exploring: Frappe and ERPNext</h3>
-              <p class="chips"><span class="chip chip--wip">Exploration / Active work</span></p>
-            </header>
-            <div class="prose prose--wide">
-              <p>
-                This is exploration, not a finished contribution. I'm not claiming any merged work here.
-              </p>
-            </div>
-            <ul class="ticks ticks--tall">
-              <li>Studying the <a href="https://github.com/frappe/erpnext" target="_blank" rel="noopener noreferrer">Frappe / ERPNext<span class="sr-only"> (opens in a new tab)</span></a> codebase</li>
-              <li>Investigating issue #57313</li>
-              <li>Investigating issue #57315</li>
-              <li>Understanding the existing architecture</li>
-              <li>Preparing potential fixes and contributions</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ PROJECTS ============ -->
-    <section class="sheet" id="projects" data-sheet="projects" data-rail-label="projects" aria-labelledby="projects-title">
-      <div class="wrap sheet__grid">
-        <div class="sheet__tab"><span class="sheet__idx mono">07</span><span class="sheet__name mono">projects</span></div>
-        <div class="sheet__body">
-          <h2 id="projects-title" class="h2">Software projects</h2>
-
-          <!-- JerrIt -->
-          <article class="case" id="jerrit" aria-labelledby="jerrit-title">
-            <header class="case__head">
-              <h3 id="jerrit-title" class="case__title">JerrIt</h3>
-              <p class="chips"><span class="chip chip--done">Public</span></p>
-            </header>
-            <div class="proj__grid">
-              <div class="prose">
-                <p>
-                  An Express.js server scaffolding library, run as a CLI. It sets up a production-shaped backend in one
-                  command: project structure, dependencies, database wiring, and an optional AI module.
-                </p>
-                <p class="tags-inline mono">Node.js, TypeScript, Express, MySQL, MongoDB, GenAI module, CLI</p>
-                <ul class="ticks">
-                  <li>Scaffolding and project structure</li>
-                  <li>Dependency management</li>
-                  <li>TypeScript support</li>
-                  <li>Plugin-based backend architecture</li>
-                  <li>Documentation</li>
-                </ul>
-                <p class="links">
-                  <a href="https://github.com/TomLucasakaTGeek/JerrIt" target="_blank" rel="noopener noreferrer">JerrIt on GitHub<span class="sr-only"> (opens in a new tab)</span></a>
-                </p>
-              </div>
-
-              <div class="scaffold instrument" id="jerrit-scaffold">
-                <p class="scaffold__cmd mono"><span class="term__p">$</span> npx create-jerry</p>
-                <div class="scaffold__opts">
-                  <fieldset>
-                    <legend class="mono">database</legend>
-                    <label><input type="radio" name="jdb" value="mongo" checked> MongoDB</label>
-                    <label><input type="radio" name="jdb" value="mysql"> MySQL</label>
-                  </fieldset>
-                  <fieldset>
-                    <legend class="mono">language</legend>
-                    <label><input type="radio" name="jlang" value="js" checked> JavaScript</label>
-                    <label><input type="radio" name="jlang" value="ts"> TypeScript</label>
-                  </fieldset>
-                  <fieldset>
-                    <legend class="mono">AI module</legend>
-                    <label><input type="radio" name="jai" value="no" checked> No</label>
-                    <label><input type="radio" name="jai" value="yes"> Yes</label>
-                  </fieldset>
-                </div>
-                <pre class="scaffold__tree mono" aria-live="polite" data-scaffold-tree></pre>
-                <p class="scaffold__note mono" data-scaffold-note></p>
-                <p class="scaffold__src mono">Structure as documented in the project README.</p>
-              </div>
-            </div>
-          </article>
-
-          <!-- Zwip-AI -->
-          <article class="case" id="zwip" aria-labelledby="zwip-title">
-            <header class="case__head">
-              <h3 id="zwip-title" class="case__title">Zwip-AI</h3>
-              <p class="chips"><span class="chip chip--done">Public</span></p>
-            </header>
-            <div class="proj__grid">
-              <div class="prose">
-                <p>A full-stack AI services platform with a separate frontend and backend, user authentication, and persistence.</p>
-                <ul class="ticks">
-                  <li>Article generation</li>
-                  <li>Image generation</li>
-                  <li>Resume review</li>
-                  <li>Background removal</li>
-                  <li>Authentication and OAuth</li>
-                </ul>
-                <p class="links">
-                  <a href="https://github.com/TomLucasakaTGeek/zwip" target="_blank" rel="noopener noreferrer">Zwip-AI on GitHub<span class="sr-only"> (opens in a new tab)</span></a>
-                </p>
-              </div>
-              <div class="layers panel" aria-label="Layers of the application. Hover a layer to highlight its technologies.">
-                <div class="layer" data-layer="client"><span class="layer__name mono">client</span><span class="layer__tech"><span class="tag tag--static" data-tag="react">React</span><span class="tag tag--static" data-tag="clerk">Clerk</span></span></div>
-                <div class="layer" data-layer="api"><span class="layer__name mono">API</span><span class="layer__tech"><span class="tag tag--static" data-tag="nodejs">Node.js</span><span class="tag tag--static" data-tag="express">Express</span></span></div>
-                <div class="layer" data-layer="data"><span class="layer__name mono">data</span><span class="layer__tech"><span class="tag tag--static" data-tag="postgresql">PostgreSQL</span></span></div>
-                <div class="layer" data-layer="services"><span class="layer__name mono">AI and media services</span><span class="layer__tech"><span class="tag tag--static" data-tag="gemini">Gemini</span><span class="tag tag--static" data-tag="clipdrop">Clipdrop</span><span class="tag tag--static" data-tag="cloudinary">Cloudinary</span></span></div>
-              </div>
-            </div>
-          </article>
-
-          <!-- More work -->
-          <div class="more" id="more-work">
-            <h3 class="more__title">More work</h3>
-            <ul class="more__list">
-              <li>
-                <div>
-                  <h4><a href="https://github.com/TomLucasakaTGeek/Stream_IT" target="_blank" rel="noopener noreferrer">StreamBit<span class="sr-only"> (opens in a new tab)</span></a></h4>
-                  <p class="mono more__stack">TypeScript</p>
-                </div>
-                <p>A live-streaming platform with Lightning and Bitcoin payments, using QR codes and payment receipts.</p>
-              </li>
-              <li>
-                <div>
-                  <h4><a href="https://github.com/TomLucasakaTGeek/Bitcoin-implementation" target="_blank" rel="noopener noreferrer">Bitcoin implementation<span class="sr-only"> (opens in a new tab)</span></a></h4>
-                  <p class="mono more__stack">Python</p>
-                </div>
-                <p>Bitcoin concepts built from scratch in Python: how Bitcoin works, how Bitcoin Script works, and a take on the transaction optimization problem.</p>
-              </li>
-              <li>
-                <div>
-                  <h4><a href="https://github.com/TomLucasakaTGeek/Argo_GitOps" target="_blank" rel="noopener noreferrer">Argo GitOps<span class="sr-only"> (opens in a new tab)</span></a></h4>
-                  <p class="mono more__stack">Docker, Kubernetes, Argo CD</p>
-                </div>
-                <p>A DevOps project that containerises a simple Express app, deploys it to a Kubernetes cluster with Argo CD, and manages a canary release with Argo Rollouts. The README documents each step and the difficulties I hit.</p>
-              </li>
-            </ul>
+            </figure>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- ============ SKILLS ============ -->
-    <section class="sheet" id="skills" data-sheet="skills" data-nav-target="projects" data-rail-label="skills" aria-labelledby="skills-title">
-      <div class="wrap sheet__grid">
-        <div class="sheet__tab"><span class="sheet__idx mono">08</span><span class="sheet__name mono">skills</span></div>
-        <div class="sheet__body">
-          <h2 id="skills-title" class="h2">Skills, grouped by what they're for</h2>
-          <div class="prose prose--wide">
-            <p>Not ranked. Depth varies: some of these I use constantly, some I've used on a project or two, and a few I'm still learning.</p>
-          </div>
-          <dl class="skills">
-            <div>
-              <dt>Languages</dt>
-              <dd><ul><li data-tag="python">Python</li><li data-tag="javascript">JavaScript</li><li data-tag="typescript">TypeScript</li><li data-tag="java">Java</li></ul></dd>
-            </div>
-            <div>
-              <dt>Backend</dt>
-              <dd><ul><li data-tag="nodejs">Node.js</li><li data-tag="express">Express</li><li data-tag="fastapi">FastAPI</li><li>REST APIs</li></ul></dd>
-            </div>
-            <div>
-              <dt>AI systems</dt>
-              <dd><ul><li>LLMs</li><li>RAG</li><li>Agents</li><li data-tag="langgraph">LangGraph</li><li data-tag="mcp">MCP</li><li data-tag="embeddings">Embeddings</li><li data-tag="qdrant">Qdrant</li><li data-tag="bm25">BM25</li><li data-tag="reranking">Reranking</li><li>LoRA</li><li>QLoRA</li></ul></dd>
-            </div>
-            <div>
-              <dt>Data</dt>
-              <dd><ul><li data-tag="postgresql">PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li data-tag="sqlite">SQLite</li><li>Multimodal data processing</li><li>Deduplication</li><li>Metadata processing</li></ul></dd>
-            </div>
-            <div>
-              <dt>Infrastructure</dt>
-              <dd><ul><li data-tag="docker">Docker</li><li>Git</li><li>GitHub Actions</li><li>Remote environments</li><li>NAS</li><li>CI/CD concepts</li></ul></dd>
-            </div>
-            <div>
-              <dt>Automation</dt>
-              <dd><ul><li data-tag="playwright">Playwright</li><li>Browser automation</li><li data-tag="browser-use">Browser Use</li><li data-tag="camoufox">Camoufox</li></ul></dd>
-            </div>
-            <div>
-              <dt>Frontend</dt>
-              <dd><ul><li>HTML</li><li>CSS</li><li data-tag="javascript">JavaScript</li><li data-tag="react">React</li></ul></dd>
-            </div>
-          </dl>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ PROOF ============ -->
-    <section class="sheet" id="proof" data-sheet="proof" data-nav-target="projects" data-rail-label="github" aria-labelledby="proof-title">
-      <div class="wrap sheet__grid">
-        <div class="sheet__tab"><span class="sheet__idx mono">09</span><span class="sheet__name mono">github</span></div>
-        <div class="sheet__body">
-          <h2 id="proof-title" class="h2">Read the code</h2>
-          <div class="prose prose--wide">
-            <p>
-              My GitHub profile is the primary proof of work. Anything on this page that is public links to a
-              repository you can open. Work at InfoBay.AI is private, and for projects above without a repository link,
-              the write-up on this page is what is public so far.
-            </p>
-          </div>
-
-          <div class="repos instrument">
-            <p class="repos__cmd mono"><span class="term__p">$</span> gh repo list TomLucasakaTGeek</p>
-            <ul class="mono">
-              <li><a href="https://github.com/TomLucasakaTGeek/JerrIt" target="_blank" rel="noopener noreferrer">JerrIt<span class="sr-only"> (opens in a new tab)</span></a><span>Express server scaffolding CLI</span></li>
-              <li><a href="https://github.com/TomLucasakaTGeek/Bitcoin-implementation" target="_blank" rel="noopener noreferrer">Bitcoin-implementation<span class="sr-only"> (opens in a new tab)</span></a><span>Bitcoin from scratch, in Python</span></li>
-              <li><a href="https://github.com/TomLucasakaTGeek/caravan" target="_blank" rel="noopener noreferrer">caravan<span class="sr-only"> (opens in a new tab)</span></a><span>Fork of caravan-bitcoin/caravan</span></li>
-              <li><a href="https://github.com/TomLucasakaTGeek/Stream_IT" target="_blank" rel="noopener noreferrer">Stream_IT<span class="sr-only"> (opens in a new tab)</span></a><span>StreamBit, live streaming with payments</span></li>
-              <li><a href="https://github.com/TomLucasakaTGeek/zwip" target="_blank" rel="noopener noreferrer">zwip<span class="sr-only"> (opens in a new tab)</span></a><span>Zwip-AI, AI services platform</span></li>
-              <li><a href="https://github.com/TomLucasakaTGeek/Argo_GitOps" target="_blank" rel="noopener noreferrer">Argo_GitOps<span class="sr-only"> (opens in a new tab)</span></a><span>Canary releases with Argo CD</span></li>
-            </ul>
-          </div>
-          <p class="proof__cta">
-            <a class="btn btn--primary" href="https://github.com/TomLucasakaTGeek" target="_blank" rel="noopener noreferrer">Open my GitHub profile<span class="sr-only"> (opens in a new tab)</span></a>
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ ENGINEERING LOG ============ -->
-    <section class="sheet" id="log" data-sheet="log" data-nav-target="projects" data-rail-label="log" aria-labelledby="log-title">
-      <div class="wrap sheet__grid">
-        <div class="sheet__tab"><span class="sheet__idx mono">10</span><span class="sheet__name mono">log</span></div>
-        <div class="sheet__body">
-          <h2 id="log-title" class="h2">Engineering log</h2>
-          <div class="prose prose--wide">
-            <p>
-              Notes from building, written in public: what I built, what broke, and what I measured. These are the
-              entries planned so far. None are written yet.
-            </p>
-          </div>
-          <ol class="log">
-            <li>
-              <span class="log__tag mono">[build]</span>
+        <!-- Local Agentic Job Engine -->
+        <div class="block" id="job-engine" data-name="Local Agentic Job Engine">
+          <article class="tb spot">
+            <div class="tb__title">
               <h3>Local Agentic Job Engine</h3>
-              <span class="chip chip--soon">Coming soon</span>
-            </li>
-            <li>
-              <span class="log__tag mono">[research]</span>
-              <h3>Can AI-generated video be reliably separated from CGI?</h3>
-              <span class="chip chip--soon">Coming soon</span>
-            </li>
-            <li>
-              <span class="log__tag mono">[open source]</span>
-              <h3>Understanding Caravan's UTXO architecture</h3>
-              <span class="chip chip--soon">Coming soon</span>
-            </li>
-            <li>
-              <span class="log__tag mono">[systems]</span>
-              <h3>When should an agent not be used?</h3>
-              <span class="chip chip--soon">Coming soon</span>
-            </li>
-          </ol>
-          <p class="note">Themes I plan to write about: AI systems, agent architectures, RAG, evaluation, open source, system design, multimodal datasets, engineering experiments, and failure analysis.</p>
-        </div>
-      </div>
-    </section>
+              <div class="badges"><span class="badge badge--plain">Concept / planned engineering project</span></div>
+            </div>
+            <div class="tb__meta">
+              <div class="tb__cell"><span class="tb__label">What</span>Local multi-agent system for parts of the job-application workflow</div>
+              <div class="tb__cell"><span class="tb__label">Hardware target</span>RTX 5070, 12 GB VRAM</div>
+              <div class="tb__cell"><span class="tb__label">Planned inference</span>Local, via vLLM</div>
+            </div>
+          </article>
 
-    <!-- ============ PRINCIPLES ============ -->
-    <section class="sheet" id="principles" data-sheet="principles" data-nav-target="contact" data-rail-label="principles" aria-labelledby="principles-title">
-      <div class="wrap sheet__grid">
-        <div class="sheet__tab"><span class="sheet__idx mono">11</span><span class="sheet__name mono">principles</span></div>
-        <div class="sheet__body">
-          <h2 id="principles-title" class="h2">How I work</h2>
-          <dl class="principles">
-            <div><dt>First principles</dt><dd>Understand the underlying system before adding abstraction.</dd></div>
-            <div><dt>Determinism before agents</dt><dd>Use deterministic systems wherever the workflow is known.</dd></div>
-            <div><dt>Measure before claiming</dt><dd>Experiments need metrics, failure analysis, and reproducibility.</dd></div>
-            <div><dt>Data is infrastructure</dt><dd>AI systems are constrained by the quality and structure of their data.</dd></div>
-            <div><dt>Build in public</dt><dd>Code, experiments, failures, and reasoning should become public proof of work when appropriate.</dd></div>
-            <div><dt>Open source as proof</dt><dd>Contributions should show that you can understand and modify real-world systems.</dd></div>
-          </dl>
-        </div>
-      </div>
-    </section>
+          <div class="feature feature--engine">
+            <div class="feature__copy">
+              <p>A planned privacy-oriented, local multi-agent system that would automate parts of the engineering job-application workflow. It is an experiment in local, privacy-conscious, resilient browser automation. <strong>It has not been built yet</strong>: this is the architecture I intend to implement, shown so the design thinking is visible.</p>
+              <blockquote class="principle-quote">Use deterministic automation whenever the workflow is known, and use agents only when deterministic automation cannot reliably handle the situation.</blockquote>
 
-    <!-- ============ CONTACT ============ -->
-    <section class="sheet sheet--last" id="contact" data-sheet="contact" data-rail-label="contact" aria-labelledby="contact-title">
-      <div class="wrap sheet__grid">
-        <div class="sheet__tab"><span class="sheet__idx mono">12</span><span class="sheet__name mono">contact</span></div>
-        <div class="sheet__body">
-          <h2 id="contact-title" class="statement statement--contact">Let's build something interesting.</h2>
-          <div class="prose prose--wide">
-            <p>
-              If you're working on data infrastructure, agent systems, evaluation, or open source, and this page
-              suggests I could be useful, I'd like to hear from you.
-            </p>
+              <h4>Planned security architecture</h4>
+              <ul class="check-list">
+                <li><strong>Non-root Docker container</strong> for the automation runtime</li>
+                <li><strong>Restricted mounts</strong> so it only sees what it needs</li>
+                <li><strong>Read-only input data</strong></li>
+                <li><strong>Write-only output directory</strong></li>
+                <li><strong>Local inference</strong> so application data stays on the machine</li>
+              </ul>
+              <p class="callout"><strong>No overclaiming.</strong> This does not make the system perfectly secure, and it does not guarantee getting past anti-bot systems. The design goal is fewer ways to go wrong, and a human approving anything that matters.</p>
+
+              <p class="tags-label">Planned stack. Hover a tag to see where it would fit in the diagram.</p>
+              <div class="tags" role="group" aria-label="Job engine technologies">
+                <button class="tag" type="button" data-dg-target="engine" data-nodes="llm dom reason" aria-pressed="false">LangGraph</button>
+                <button class="tag" type="button" data-dg-target="engine" data-nodes="llm reason" aria-pressed="false">vLLM</button>
+                <button class="tag" type="button" data-dg-target="engine" data-nodes="llm dom reason" aria-pressed="false">Qwen 2.5 Coder</button>
+                <button class="tag" type="button" data-dg-target="engine" data-nodes="llm dom reason" aria-pressed="false">DeepSeek-R1-Distill-Qwen</button>
+                <button class="tag" type="button" data-dg-target="engine" data-nodes="ingest validate" aria-pressed="false">Pydantic</button>
+                <button class="tag" type="button" data-dg-target="engine" data-nodes="tracker" aria-pressed="false">SQLite</button>
+                <button class="tag" type="button" data-dg-target="engine" data-nodes="browser" aria-pressed="false">Playwright</button>
+                <button class="tag" type="button" data-dg-target="engine" data-nodes="browser reason" aria-pressed="false">Browser Use</button>
+                <button class="tag" type="button" data-dg-target="engine" data-nodes="browser" aria-pressed="false">Camoufox</button>
+                <button class="tag" type="button" data-dg-target="engine" data-nodes="cached browser" aria-pressed="false">Deterministic automation</button>
+                <button class="tag" type="button" data-dg-target="engine" data-nodes="llm dom reason" aria-pressed="false">Agentic fallback</button>
+                <button class="tag" type="button" data-dg-target="engine" data-nodes="approve" aria-pressed="false">Human-in-the-loop</button>
+                <span class="tag">Docker</span>
+                <span class="tag">MCP</span>
+              </div>
+            </div>
+
+            <figure class="diagram instrument" data-diagram="engine">
+              <div class="instrument__bar diagram__bar">
+                <span class="led led--amber" aria-hidden="true"></span><span>fig.6 job flow</span>
+                <div class="diagram__controls">
+                  <button class="mini mini--mode" type="button" data-scenario="known" aria-pressed="true">Known workflow</button>
+                  <button class="mini mini--mode" type="button" data-scenario="unknown" aria-pressed="false">Unknown workflow</button>
+                  <button class="mini" type="button" data-action="toggle" aria-pressed="true">Pause</button>
+                </div>
+              </div>
+              <div class="diagram__stage" data-dg-stage></div>
+              <p class="diagram__readout" data-readout>Choose a scenario. A known workflow never touches a model.</p>
+              <ul class="legend" aria-hidden="true">
+                <li><i></i>deterministic</li><li><i class="c-agent"></i>agentic fallback</li>
+              </ul>
+              <figcaption>Planned architecture. Not implemented.</figcaption>
+              <ol class="sr-only">
+                <li>Incoming job</li><li>Ingestion</li><li>URL and ATS detection</li><li>Cached deterministic workflow. If known, go to browser automation. If unknown, go to an LLM agent, then DOM / AXTree, then a reasoning agent, then browser automation.</li><li>Validation</li><li>Submit or human approval</li><li>Tracker</li>
+              </ol>
+            </figure>
           </div>
-          <ul class="contact">
-            <li><a href="https://github.com/TomLucasakaTGeek" target="_blank" rel="noopener noreferrer"><span class="contact__k">GitHub</span><span class="contact__v mono">github.com/TomLucasakaTGeek</span><span class="sr-only"> (opens in a new tab)</span></a></li>
-            <li><a href="https://www.linkedin.com/in/khannatanmay/" target="_blank" rel="noopener noreferrer"><span class="contact__k">LinkedIn</span><span class="contact__v mono">linkedin.com/in/khannatanmay</span><span class="sr-only"> (opens in a new tab)</span></a></li>
-            <li><a href="https://x.com/KTanmay_hex" target="_blank" rel="noopener noreferrer"><span class="contact__k">X</span><span class="contact__v mono">x.com/KTanmay_hex</span><span class="sr-only"> (opens in a new tab)</span></a></li>
-            <li><a href="mailto:tanmaykhanna2003@gmail.com"><span class="contact__k">Email</span><span class="contact__v mono">tanmaykhanna2003@gmail.com</span></a></li>
-            <li><a href="tel:+917007409516"><span class="contact__k">Phone</span><span class="contact__v mono">+91 70074 09516</span></a></li>
-          </ul>
+
+          <h4 style="margin: 2.5rem 0 0.75rem;">Benchmarks I intend to measure</h4>
+          <div class="table-wrap">
+            <table class="table">
+              <caption>Planned metrics. The system is not built, so nothing has been measured.</caption>
+              <thead><tr><th scope="col">Metric</th><th scope="col">Result</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Application completion rate</th><td class="pending">not measured; not built yet</td></tr>
+                <tr><th scope="row">Human intervention rate</th><td class="pending">not measured; not built yet</td></tr>
+                <tr><th scope="row">Workflow recovery rate</th><td class="pending">not measured; not built yet</td></tr>
+                <tr><th scope="row">Model calls per application</th><td class="pending">not measured; not built yet</td></tr>
+                <tr><th scope="row">Latency</th><td class="pending">not measured; not built yet</td></tr>
+                <tr><th scope="row">VRAM usage (12 GB target)</th><td class="pending">not measured; not built yet</td></tr>
+                <tr><th scope="row">Deterministic vs agentic execution ratio</th><td class="pending">not measured; not built yet</td></tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
     </section>
+
+    <!-- ===================================================== OPEN SOURCE -->
+    <section class="section" id="open-source" data-nav="open-source" aria-labelledby="oss-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="path">~/open-source</p>
+          <h2 id="oss-title">Engineering in open source.</h2>
+          <p>Working in other people's codebases is how I practise reading, changing, testing and maintaining real software. Each entry states what was done and where it stands.</p>
+        </header>
+
+        <div class="block" id="jenkins" data-tech="java mcp" data-name="Jenkins MCP plugin">
+          <article class="tb spot">
+            <div class="tb__title">
+              <h3>Jenkins MCP server plugin</h3>
+              <div class="badges"><span class="badge badge--wip">Open pull request</span></div>
+            </div>
+            <div class="tb__body">
+              <dl class="dossier" style="margin-top:0">
+                <div class="dossier__row"><dt>Repository</dt><dd><a href="https://github.com/jenkinsci/mcp-server-plugin" target="_blank" rel="noopener noreferrer">jenkinsci/mcp-server-plugin</a> (my fork: <a href="https://github.com/TomLucasakaTGeek/mcp-server-plugin-fork" target="_blank" rel="noopener noreferrer">mcp-server-plugin-fork</a>)</dd></div>
+                <div class="dossier__row"><dt>Problem</dt><dd><a href="https://github.com/jenkinsci/mcp-server-plugin/issues/228" target="_blank" rel="noopener noreferrer">Issue #228</a>: expose Declarative Pipeline validation through MCP.</dd></div>
+                <div class="dossier__row"><dt>Technical approach</dt><dd>Reuse Jenkins' Declarative Pipeline parser behind a read-only MCP tool that requires Jenkins.READ.</dd></div>
+                <div class="dossier__row"><dt>Code changes</dt><dd>A validateJenkinsfile tool in the server (Java), a production dependency on pipeline-model-definition, an updated expected tool list, and integration test cases for valid, malformed and empty input.</dd></div>
+                <div class="dossier__row"><dt>Testing and validation</dt><dd>Compilation and test-compilation pass. The integration tests could not exercise the tool because the MCP client failed to initialise in my environment, and that is stated in the PR.</dd></div>
+                <div class="dossier__row"><dt>Current status</dt><dd><a href="https://github.com/jenkinsci/mcp-server-plugin/pull/271" target="_blank" rel="noopener noreferrer">Pull request #271</a> is open with no reviews yet (last checked 15 November 2026). Not merged. <a href="#cases" data-open-tab="tab-cs-jenkins">Full case study</a>.</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+
+        <div class="block" id="caravan" data-tech="javascript typescript" data-name="Unchained Caravan">
+          <article class="tb spot">
+            <div class="tb__title">
+              <h3>Unchained Caravan</h3>
+              <div class="badges"><span class="badge badge--research">Pull request submitted</span></div>
+            </div>
+            <div class="tb__body">
+              <dl class="dossier" style="margin-top:0">
+                <div class="dossier__row"><dt>Repository</dt><dd><a href="https://github.com/caravan-bitcoin/caravan" target="_blank" rel="noopener noreferrer">caravan-bitcoin/caravan</a>, a Bitcoin multisig coordinator monorepo (my fork: <a href="https://github.com/TomLucasakaTGeek/caravan" target="_blank" rel="noopener noreferrer">caravan</a>)</dd></div>
+                <div class="dossier__row"><dt>Problem</dt><dd><a href="https://github.com/caravan-bitcoin/caravan/issues/386" target="_blank" rel="noopener noreferrer">Issue #386</a>: consolidate the UTXO and Coin types for maintainability.</dd></div>
+                <div class="dossier__row"><dt>Technical approach</dt><dd>Merge the ReconstructedUtxo and Coin types into one ReconstructedCoin type that holds the values for both, removing redundancy.</dd></div>
+                <div class="dossier__row"><dt>Code changes</dt><dd>Refactoring in utxoReconstruction.ts and utxo.ts, with comments updated to match.</dd></div>
+                <div class="dossier__row"><dt>Testing and validation</dt><dd>Described in the pull request. I do not claim new test coverage here.</dd></div>
+                <div class="dossier__row"><dt>Current status</dt><dd><a href="https://github.com/caravan-bitcoin/caravan/pull/463" target="_blank" rel="noopener noreferrer">Pull request #463</a> was submitted for review; its page shows the current state.</dd></div>
+              </dl>
+              <p class="tags-label">Also worked on in the same codebase</p>
+              <ul class="plain-list">
+                <li>Migrated ESLint from v7 to v9</li>
+                <li>Responsive UI improvements using React, JavaScript and Tailwind</li>
+              </ul>
+              <!-- Add pull-request links for the two items above when available. -->
+            </div>
+          </article>
+        </div>
+
+        <div class="block" id="exploring" data-name="Exploration">
+          <div class="subhead"><h3>Currently exploring</h3><span class="badge badge--wip">Exploration / active work</span></div>
+          <div class="two-col">
+            <div class="prose">
+              <p>These are codebases I am studying, not contributions. I am not claiming any pull request or merge for either.</p>
+            </div>
+            <ul class="tracks" aria-label="Open-source exploration">
+              <li><span><a href="https://github.com/frappe/erpnext" target="_blank" rel="noopener noreferrer">Frappe / ERPNext</a>: studying the codebase, investigating issues #57313 and #57315, preparing potential fixes</span><span class="badge badge--wip">Active</span></li>
+              <li><span><a href="https://github.com/HSF/phoenix" target="_blank" rel="noopener noreferrer">CERN-HSF / Phoenix</a>: exploring the ecosystem and its architecture</span><span class="badge badge--wip">Active</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== PROJECTS -->
+    <section class="section" id="projects" data-nav="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="path">~/projects</p>
+          <h2 id="projects-title">Software I have built.</h2>
+          <p>The repositories are public, so the code is the honest record. Each card says what works and what its own README lists as not built yet.</p>
+        </header>
+
+        <article class="tb spot" id="rl-card" data-tech="python evaluation validation" data-name="Reliability-Lab">
+          <div class="tb__title"><h3>Reliability-Lab</h3><span class="badge badge--done">Public repo</span></div>
+          <div class="tb__body">
+            <p>A Python AI evaluation, tracing and regression-testing framework with a local dashboard. It runs against synthetic fixtures rather than a real model, so it demonstrates the method, not model performance. It is also my most complete engineering write-up, so the details are in the <a href="#cases" data-open-tab="tab-cs-rl">case study</a>.</p>
+            <p style="margin-top:1rem"><a class="btn" href="https://github.com/TomLucasakaTGeek/Reliability-Lab" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>View Reliability-Lab</a></p>
+          </div>
+        </article>
+
+        <div class="feature" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); margin-top: 2rem;">
+          <article class="tb spot" id="jerrit" data-tech="node express javascript typescript sql architecture" data-name="JerrIt">
+            <div class="tb__title"><h3>JerrIt (create-jerry)</h3><span class="badge badge--done">Public repo</span></div>
+            <div class="tb__body">
+              <p>An interactive CLI that scaffolds an Express backend. You run <code>npx create-jerry</code>, answer prompts, and get a structured project.</p>
+              <ul class="plain-list">
+                <li>MongoDB or MySQL setup</li>
+                <li>JavaScript or TypeScript output</li>
+                <li>Optional AI module with a chat endpoint (OpenAI SDK)</li>
+                <li>Plugin-based generator that injects routes and dependencies</li>
+              </ul>
+              <p class="callout"><strong>Not built yet, per its README:</strong> authentication plugin, Redis caching, Docker support, test setup and deployment presets. The README also lists a TypeScript migration as planned.</p>
+              <p class="tags-label">Stack</p>
+              <ul class="tags"><li class="tag">Node.js</li><li class="tag">Express</li><li class="tag">Inquirer</li><li class="tag">Mongoose</li><li class="tag">mysql2</li><li class="tag">OpenAI SDK (optional)</li></ul>
+              <p style="margin-top:1.25rem"><a class="btn" href="https://github.com/TomLucasakaTGeek/JerrIt" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>View JerrIt</a></p>
+            </div>
+          </article>
+
+          <article class="tb spot" id="zwip" data-tech="node express javascript sql rest llms" data-name="Zwip-AI">
+            <div class="tb__title"><h3>Zwip-AI</h3><span class="badge badge--done">Public repo</span></div>
+            <div class="tb__body">
+              <p>A full-stack platform that offers several AI services from one app, with a separate React client and Express server.</p>
+              <ul class="plain-list">
+                <li>Gemini for article generation, title generation and resume review</li>
+                <li>Clipdrop for image generation and background removal</li>
+                <li>Clerk authentication, with data stored in PostgreSQL (Neon)</li>
+              </ul>
+              <p class="callout"><strong>Not built yet, per its README:</strong> export options, a history dashboard, image upscaling and team workspaces.</p>
+              <p class="tags-label">Stack</p>
+              <ul class="tags"><li class="tag">React</li><li class="tag">Tailwind</li><li class="tag">Node.js</li><li class="tag">Express</li><li class="tag">PostgreSQL</li><li class="tag">Gemini</li><li class="tag">Clipdrop</li><li class="tag">Clerk</li></ul>
+              <p style="margin-top:1.25rem"><a class="btn" href="https://github.com/TomLucasakaTGeek/zwip" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>View Zwip-AI</a></p>
+            </div>
+          </article>
+        </div>
+
+        <div class="subhead"><h3>More work</h3></div>
+        <div class="table-wrap">
+          <table class="table">
+            <caption>Smaller public projects</caption>
+            <thead><tr><th scope="col">Project</th><th scope="col">What it is</th><th scope="col">Repo</th></tr></thead>
+            <tbody>
+              <tr id="streambit" data-tech="typescript" data-name="StreamBit"><th scope="row">StreamBit</th><td>A live-streaming platform with Lightning and Bitcoin payments, using QR codes and payment receipts.</td><td><a href="https://github.com/TomLucasakaTGeek/Stream_IT" target="_blank" rel="noopener noreferrer">Stream_IT</a></td></tr>
+              <tr id="bitcoin" data-tech="python" data-name="Bitcoin implementation"><th scope="row">Bitcoin implementation</th><td>Bitcoin concepts built from scratch in Python: how Bitcoin works, how Bitcoin Script works, and a take on the transaction-optimisation problem.</td><td><a href="https://github.com/TomLucasakaTGeek/Bitcoin-implementation" target="_blank" rel="noopener noreferrer">Bitcoin-implementation</a></td></tr>
+              <tr id="argo" data-tech="docker git" data-name="Argo GitOps"><th scope="row">Argo GitOps</th><td>A DevOps project that containerises a simple Express app, deploys it to a Kubernetes cluster with Argo CD, and manages a canary release with Argo Rollouts.</td><td><a href="https://github.com/TomLucasakaTGeek/Argo_GitOps" target="_blank" rel="noopener noreferrer">Argo_GitOps</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="block" id="proof" data-name="GitHub">
+          <div class="subhead"><h3>Read the code</h3></div>
+          <p style="max-width:62ch;color:var(--ink-2);margin-bottom:1.5rem">My GitHub profile is the primary proof of work. Work at InfoBay.AI is private, and the AI Knowledge Platform and SAGA have no public repository, so those are described rather than linked.</p>
+          <div class="table-wrap ledger">
+            <table class="table">
+              <caption>github.com/TomLucasakaTGeek</caption>
+              <thead><tr><th scope="col">Repository</th><th scope="col">Contents</th></tr></thead>
+              <tbody>
+                <tr><th scope="row"><a href="https://github.com/TomLucasakaTGeek/Reliability-Lab" target="_blank" rel="noopener noreferrer">Reliability-Lab</a></th><td>AI evaluation, tracing and regression testing framework</td></tr>
+                <tr><th scope="row"><a href="https://github.com/TomLucasakaTGeek/mcp-server-plugin-fork" target="_blank" rel="noopener noreferrer">mcp-server-plugin-fork</a></th><td>Fork of jenkinsci/mcp-server-plugin, used for the validateJenkinsfile work</td></tr>
+                <tr><th scope="row"><a href="https://github.com/TomLucasakaTGeek/JerrIt" target="_blank" rel="noopener noreferrer">JerrIt</a></th><td>Express scaffolding CLI (create-jerry)</td></tr>
+                <tr><th scope="row"><a href="https://github.com/TomLucasakaTGeek/caravan" target="_blank" rel="noopener noreferrer">caravan</a></th><td>Fork of caravan-bitcoin/caravan, used for contribution work</td></tr>
+                <tr><th scope="row"><a href="https://github.com/TomLucasakaTGeek/zwip" target="_blank" rel="noopener noreferrer">zwip</a></th><td>Zwip-AI, an AI services platform</td></tr>
+                <tr><th scope="row"><a href="https://github.com/TomLucasakaTGeek/Bitcoin-implementation" target="_blank" rel="noopener noreferrer">Bitcoin-implementation</a></th><td>Bitcoin concepts from scratch in Python</td></tr>
+                <tr><th scope="row"><a href="https://github.com/TomLucasakaTGeek/Stream_IT" target="_blank" rel="noopener noreferrer">Stream_IT</a></th><td>StreamBit, a live-streaming platform with payments</td></tr>
+                <tr><th scope="row"><a href="https://github.com/TomLucasakaTGeek/Argo_GitOps" target="_blank" rel="noopener noreferrer">Argo_GitOps</a></th><td>Kubernetes canary releases with Argo CD</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="margin-top:1.5rem"><a class="btn btn--primary" href="https://github.com/TomLucasakaTGeek" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Open the GitHub profile</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== SKILLS -->
+    <section class="section" id="skills" data-nav="projects" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="path">~/skills</p>
+          <h2 id="skills-title">Skills, with the evidence behind them.</h2>
+          <p>Grouped by capability, not ranked. The marker on each skill says how I have used it. Hover or focus one to see where it appears on this page.</p>
+        </header>
+
+        <ul class="lvl-legend" aria-label="Level key">
+          <li><span class="lvl-sample" data-level="pro"></span>Professional experience: used in my job</li>
+          <li><span class="lvl-sample" data-level="impl"></span>Implemented: built in a project</li>
+          <li><span class="lvl-sample" data-level="working"></span>Working knowledge: used, not deep</li>
+          <li><span class="lvl-sample" data-level="exploring"></span>Exploring: learning now</li>
+        </ul>
+
+        <div class="bom">
+          <div class="bom__row"><h3 class="bom__group">Programming</h3><ul class="tags">
+              <li><button class="tag" type="button" data-skill="python" data-level="pro">Python</button></li>
+              <li><button class="tag" type="button" data-skill="javascript" data-level="impl">JavaScript</button></li>
+              <li><button class="tag" type="button" data-skill="typescript" data-level="impl">TypeScript</button></li>
+              <li><button class="tag" type="button" data-skill="java" data-level="impl">Java</button></li>
+              <li><button class="tag" type="button" data-skill="cpp" data-level="working">C/C++ fundamentals</button></li>
+          </ul></div>
+          <div class="bom__row"><h3 class="bom__group">Backend and software engineering</h3><ul class="tags">
+              <li><button class="tag" type="button" data-skill="node" data-level="impl">Node.js</button></li>
+              <li><button class="tag" type="button" data-skill="express" data-level="impl">Express</button></li>
+              <li><button class="tag" type="button" data-skill="fastapi" data-level="impl">FastAPI</button></li>
+              <li><button class="tag" type="button" data-skill="rest" data-level="impl">REST APIs</button></li>
+              <li><button class="tag" type="button" data-skill="architecture" data-level="impl">Backend architecture</button></li>
+              <li><button class="tag" type="button" data-skill="sql" data-level="impl">SQL and databases</button></li>
+          </ul></div>
+          <div class="bom__row"><h3 class="bom__group">AI engineering</h3><ul class="tags">
+              <li><button class="tag" type="button" data-skill="llms" data-level="impl">LLM applications</button></li>
+              <li><button class="tag" type="button" data-skill="rag" data-level="working">RAG</button></li>
+              <li><button class="tag" type="button" data-skill="langchain" data-level="exploring">LangChain</button></li>
+              <li><button class="tag" type="button" data-skill="langgraph" data-level="working">LangGraph</button></li>
+              <li><button class="tag" type="button" data-skill="mcp" data-level="impl">MCP</button></li>
+              <li><button class="tag" type="button" data-skill="embeddings" data-level="working">Embeddings</button></li>
+              <li><button class="tag" type="button" data-skill="retrieval" data-level="working">Retrieval and reranking</button></li>
+              <li><button class="tag" type="button" data-skill="agents" data-level="exploring">Agent workflows</button></li>
+              <li><button class="tag" type="button" data-skill="evaluation" data-level="impl">AI evaluation</button></li>
+          </ul></div>
+          <div class="bom__row"><h3 class="bom__group">Data and processing</h3><ul class="tags">
+              <li><button class="tag" type="button" data-skill="multimodal" data-level="pro">Multimodal data processing</button></li>
+              <li><button class="tag" type="button" data-skill="opencv" data-level="pro">OpenCV</button></li>
+              <li><button class="tag" type="button" data-skill="pillow" data-level="pro">Pillow</button></li>
+              <li><button class="tag" type="button" data-skill="ocr" data-level="pro">OCR</button></li>
+              <li><button class="tag" type="button" data-skill="validation" data-level="pro">Data validation</button></li>
+              <li><button class="tag" type="button" data-skill="metadata" data-level="pro">Metadata processing</button></li>
+              <li><button class="tag" type="button" data-skill="dedup" data-level="pro">Deduplication</button></li>
+              <li><button class="tag" type="button" data-skill="structuring" data-level="pro">Dataset structuring</button></li>
+          </ul></div>
+          <div class="bom__row"><h3 class="bom__group">Infrastructure and tooling</h3><ul class="tags">
+              <li><button class="tag" type="button" data-skill="docker" data-level="impl">Docker</button></li>
+              <li><button class="tag" type="button" data-skill="git" data-level="impl">Git</button></li>
+              <li><button class="tag" type="button" data-skill="gha" data-level="working">GitHub Actions</button></li>
+              <li><button class="tag" type="button" data-skill="browser-automation" data-level="pro">Browser automation</button></li>
+              <li><button class="tag" type="button" data-skill="playwright" data-level="working">Playwright</button></li>
+              <li><button class="tag" type="button" data-skill="remote" data-level="pro">Remote environments</button></li>
+          </ul></div>
+        </div>
+        <p class="bom__readout" id="skills-readout" aria-live="polite">Nothing selected.</p>
+      </div>
+    </section>
+
+    <!-- ===================================================== PRINCIPLES -->
+    <section class="section section--tight" id="principles" data-nav="" aria-labelledby="principles-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="path">~/principles</p>
+          <h2 id="principles-title">How I approach engineering.</h2>
+          <p>Six rules I arrived at from the work above, not slogans I started with.</p>
+        </header>
+        <ul class="principles">
+          <li><h3>Understand before abstracting</h3><p>Understand the underlying system and its constraints before introducing complexity.</p></li>
+          <li><h3>Determinism before agents</h3><p>Use deterministic approaches when workflows are known and predictable.</p></li>
+          <li><h3>Measure before claiming</h3><p>Validate results, investigate failures, and measure actual improvements.</p></li>
+          <li><h3>Reliability is a feature</h3><p>A system has to handle imperfect inputs, edge cases and failures.</p></li>
+          <li><h3>Data is infrastructure</h3><p>The quality and structure of data directly shape how an AI system performs.</p></li>
+          <li><h3>Open source is engineering practice</h3><p>Working in existing codebases builds the ability to understand, modify, test and maintain real software.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================================================== CONTACT -->
+    <section class="band-dark" id="contact" data-nav="contact" aria-labelledby="contact-title">
+      <div class="container contact">
+        <p class="path">~/contact</p>
+        <h2 id="contact-title">Let's build something interesting.</h2>
+        <p style="color:var(--ink-2);max-width:56ch;margin:-1rem 0 2rem">If you work on data infrastructure, agent systems, evaluation or open source, and this page suggests I could be useful, I'd like to hear from you.</p>
+        <ul class="contact-links">
+          <li><a href="https://github.com/TomLucasakaTGeek" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub<span class="handle">TomLucasakaTGeek</span></a></li>
+          <li><a href="https://www.linkedin.com/in/khannatanmay/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn<span class="handle">in/khannatanmay</span></a></li>
+          <li><a href="https://x.com/KTanmay_hex" target="_blank" rel="noopener noreferrer"><svg class="icon icon--fill" aria-hidden="true"><use href="#i-x"/></svg>X<span class="handle">@KTanmay_hex</span></a></li>
+          <li><a href="mailto:tanmaykhanna2003@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email<span class="handle">tanmaykhanna2003@gmail.com</span></a></li>
+          <li><a href="tel:+917007409516"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Phone<span class="handle">+91 70074 09516</span></a></li>
+        </ul>
+      </div>
+    </section>
+
   </main>
 
-  <footer class="footer">
-    <div class="wrap footer__grid">
+  <footer class="site-footer band-dark">
+    <div class="container site-footer__grid">
       <div>
-        <p class="footer__name">Tanmay Khanna</p>
+        <strong>Tanmay Khanna</strong>
         <p>AI Systems Engineer</p>
+        <p style="margin-top:.6rem">Building systems across data, software, AI and open source.</p>
       </div>
-      <p class="footer__line">Building systems across data, software, AI and open source.</p>
-      <p class="footer__copy mono">© 2026 Tanmay Khanna</p>
+      <p>© 2026 Tanmay Khanna</p>
     </div>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>

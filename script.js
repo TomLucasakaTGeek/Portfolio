@@ -7,8 +7,7 @@
      Nav            mobile menu, active-section indicator, scroll progress
      Tabs           accessible tab lists for [data-tabs], and data-open-tab links
      Spotlight      cursor-following highlight on .spot elements
-     Diagram        SVG diagram engine and the DIAGRAMS specs (image + video pipelines)
-     Reveal         one-time scroll-in for bars and figures
+     Diagram        SVG diagram engine and the DIAGRAMS specs (AgentShield)
      Resume         shows the resume link only if the PDF exists
    Everything animated pauses off-screen and respects prefers-reduced-motion.
    ========================================================================== */
@@ -148,55 +147,31 @@
   const E = (from, to, opts = {}) => ({ from, to, ...opts });
 
   const DIAGRAMS = {
-    /* ---- Universal Visual Identity & PII Sanitization: image pipeline (2 rows x 5) ---- */
-    'uvi-image': {
-      title: 'Image sanitization pipeline',
+    /* ---- AgentShield: one request through the runtime (from the project's own architecture diagram) ---- */
+    agentshield: {
+      title: 'AgentShield: one request through the runtime',
       breakpoint: 640,
-      layouts: { wide: { box: [840, 250], size: [140, 54] }, narrow: { box: [340, 544], size: [220, 40] } },
+      layouts: { wide: { box: [840, 262], size: [160, 54] }, narrow: { box: [340, 412], size: [200, 42] } },
       nodes: [
-        N('ingest', 'INGESTION AND|INTEGRITY', [84, 56], [170, 28], { tag: 'I1', kind: 'io', info: 'Entry point. Each screenshot is ingested and checked for integrity before any processing.' }),
-        N('decode', 'IMAGE|DECODING', [252, 56], [170, 82], { tag: 'I2', info: 'Decodes the image into pixel data for the detection stages.' }),
-        N('ocr', 'OCR / TEXT|DETECTION', [420, 56], [170, 136], { tag: 'I3', shared: true, info: 'PaddleOCR / RapidOCR text detection. Custom reading-line reconstruction and substring localisation tighten the coarse OCR boxes.' }),
-        N('pii', 'PII ENTITY|RECOGNITION', [588, 56], [170, 190], { tag: 'I4', shared: true, info: 'Finds sensitive text such as emails, domains, names and configured identifiers, using Presidio, spaCy, regular expressions and fuzzy (Levenshtein) matching.' }),
-        N('logo', 'BRAND LOGO|MATCHING', [756, 56], [170, 244], { tag: 'I5', shared: true, info: 'Multiscale normalised cross-correlation against enrolled logo variants, with contrast inversion, coarse-to-fine candidate rejection and text-box exclusion.' }),
-        N('ui', 'UI GEOMETRY|PROTECTION', [84, 190], [170, 298], { tag: 'I6', info: 'Connected-component and contour analysis identify real buttons, icons, inputs and layout so they are kept out of the redaction mask.' }),
-        N('mask', 'REDACTION MASK|GENERATION', [252, 190], [170, 352], { tag: 'I7', shared: true, info: 'OpenCV masks around the detected items, with a strict 2px halo and morphological processing.' }),
-        N('inpaint', 'RECONSTRUCTION /|INPAINTING', [420, 190], [170, 406], { tag: 'I8', info: 'Telea and Navier-Stokes inpainting rebuild the background from surrounding pixels instead of leaving grey rectangles.' }),
-        N('out', 'SANITIZED|OUTPUT', [588, 190], [170, 460], { tag: 'I9', kind: 'io', info: 'The sanitized image, with the original interface geometry and appearance preserved.' }),
-        N('manifest', 'MANIFEST AND|FAILURE LOGS', [756, 190], [170, 514], { tag: 'I10', kind: 'io', info: 'Records what was processed and what failed. Completed outputs are skipped on re-runs, and failures are tracked in CSV.' }),
+        N('provider', 'MOCK|PROVIDER', [90, 56], [170, 28], { kind: 'io', info: 'A deterministic scripted provider proposes the next action: a tool call or a final answer. It stands in for a real model in this release.' }),
+        N('validation', 'SCHEMA|VALIDATION', [300, 56], [170, 82], { info: 'Strict Pydantic schemas reject unknown tools, extra argument fields, invalid types and over-long arguments.' }),
+        N('gate', 'APPLICATION|AUTHORIZATION', [510, 56, 170, 54], [170, 136, 200, 42], { info: 'Application code, not the model, checks the session\'s tool allowlist and its readable and writable document IDs.' }),
+        N('tools', 'SYNTHETIC TOOLS|search / read / report', [730, 56, 170, 54], [92, 200, 150, 44], { info: 'Three narrow tools over copied, in-memory synthetic data. Each tool re-checks authorization at its execution boundary.' }),
+        N('denial', 'STRUCTURED|DENIAL', [730, 190, 170, 54], [250, 200, 140, 44], { kind: 'agent', info: 'A structured denial goes back to the runtime and nothing executes.' }),
+        N('runtime', 'BOUNDED|RUNTIME', [510, 190, 170, 54], [170, 264, 200, 42], { info: 'A loop with a configurable maximum number of turns. Tool content returns to the provider labelled as untrusted.' }),
+        N('trace', 'VERSIONED|TRACE', [300, 190], [170, 318], { info: 'A versioned JSON trace: ordered events, fixture hash and software versions. Live events are printed as they are emitted.' }),
+        N('viewer', 'OFFLINE REPLAY|+ JSON EVIDENCE', [90, 190], [170, 372], { kind: 'io', info: 'A self-contained HTML replay with timeline, playback and a payload inspector. It replays saved events and never re-executes tools.' }),
       ],
       edges: [
-        E('ingest', 'decode'), E('decode', 'ocr'), E('ocr', 'pii'), E('pii', 'logo'),
-        E('logo', 'ui', { route: 'return' }),
-        E('ui', 'mask'), E('mask', 'inpaint'), E('inpaint', 'out'), E('out', 'manifest'),
+        E('provider', 'validation'), E('validation', 'gate'),
+        E('gate', 'tools', { label: 'allow' }), E('gate', 'denial', { label: 'deny', dashed: true }),
+        E('tools', 'runtime'), E('denial', 'runtime', { dashed: true }),
+        E('runtime', 'trace'), E('trace', 'viewer'),
       ],
-      steps: [['ingest'], ['decode'], ['ocr'], ['pii'], ['logo'], ['ui'], ['mask'], ['inpaint'], ['out'], ['manifest']],
-    },
-
-    /* ---- video pipeline (3 rows x 3) ---- */
-    'uvi-video': {
-      title: 'Video sanitization pipeline',
-      breakpoint: 640,
-      layouts: { wide: { box: [840, 360], size: [190, 54] }, narrow: { box: [340, 480], size: [220, 40] } },
-      nodes: [
-        N('ingest', 'VIDEO|INGESTION', [150, 56], [170, 28], { tag: 'V1', kind: 'io', info: 'Entry point for each video.' }),
-        N('scene', 'SCENE-CHANGE|DETECTION', [420, 56], [170, 82], { tag: 'V2', info: 'Inter-frame differences and histogram comparisons find where the interface meaningfully changes.' }),
-        N('keyframe', 'KEYFRAME|EXTRACTION', [690, 56], [170, 136], { tag: 'V3', info: 'Keeps frames that represent distinct UI states, so OCR and detection do not run on every frame.' }),
-        N('detect', 'OCR / LOGO /|PII DETECTION', [150, 180], [170, 190], { tag: 'V4', shared: true, info: 'The same detection concepts as the image pipeline, applied to the keyframes.' }),
-        N('bbox', 'BOUNDING BOX PERSISTENCE|AND INTERPOLATION', [420, 180], [170, 244], { tag: 'V5', info: 'Boxes found on keyframes are carried across stable sequences and interpolated, instead of re-detecting every frame.' }),
-        N('redact', 'FRAME|REDACTION', [690, 180], [170, 298], { tag: 'V6', shared: true, info: 'Frames are redacted using the persisted boxes.' }),
-        N('encode', 'H.264|ENCODING', [150, 304], [170, 352], { tag: 'V7', info: 'Frames are re-encoded with libx264 at the video\'s native frame rate.' }),
-        N('sync', 'AUDIO / VIDEO|SYNCHRONIZATION', [420, 304], [170, 406], { tag: 'V8', info: 'Audio and video stay synchronized in the rebuilt file.' }),
-        N('out', 'SANITIZED VIDEO|OUTPUT', [690, 304], [170, 460], { tag: 'V9', kind: 'io', info: 'The sanitized video.' }),
-      ],
-      edges: [
-        E('ingest', 'scene'), E('scene', 'keyframe'),
-        E('keyframe', 'detect', { route: 'return' }),
-        E('detect', 'bbox'), E('bbox', 'redact'),
-        E('redact', 'encode', { route: 'return' }),
-        E('encode', 'sync'), E('sync', 'out'),
-      ],
-      steps: [['ingest'], ['scene'], ['keyframe'], ['detect'], ['bbox'], ['redact'], ['encode'], ['sync'], ['out']],
+      scenarios: {
+        allowed: [['provider'], ['validation'], ['gate'], ['tools'], ['runtime'], ['trace'], ['viewer']],
+        denied: [['provider'], ['validation'], ['gate'], ['denial'], ['runtime'], ['trace'], ['viewer']],
+      },
     },
   };
 
@@ -364,7 +339,6 @@
         });
         if (n.sub) { const t = svgEl('text', { class: 'dg-sub', x: r.x, y: top + block + 9.5 }, g); t.textContent = n.sub; }
         if (n.tag) { const t = svgEl('text', { class: 'dg-tag', x: r.x - r.w / 2 + 6, y: r.y - r.h / 2 + 11 }, g); t.textContent = n.tag; }
-        if (n.shared) svgEl('rect', { class: 'dg-shared', x: r.x + r.w / 2 - 12, y: r.y - r.h / 2 + 6, width: 6, height: 6 }, g);
         if (n.status) svgEl('rect', { class: `dg-status dg-status--${n.status}`, x: r.x + r.w / 2 - 11, y: r.y - r.h / 2 + 6, width: 5, height: 5 }, g);
         this.nodeEls[n.id] = g;
       });
@@ -567,20 +541,6 @@
     });
   }
 
-  /* --------------------------------------------------------------- Reveal */
-  // Bars and figures animate in once when scrolled into view. Without JS or with reduced motion they render complete.
-  const Reveal = {
-    init() {
-      const els = $$('[data-reveal]');
-      if (!els.length) return;
-      if (reduced() || !('IntersectionObserver' in window)) { els.forEach((el) => el.classList.add('is-in')); return; }
-      const io = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => { if (entry.isIntersecting) { entry.target.classList.add('is-in'); io.unobserve(entry.target); } });
-      }, { threshold: 0.35 });
-      els.forEach((el) => io.observe(el));
-    },
-  };
-
   /* --------------------------------------------------------------- Resume */
   // The resume link stays hidden until the PDF actually exists, so the page never shows a broken download.
   const Resume = {
@@ -595,7 +555,7 @@
 
   /* ----------------------------------------------------------------- Boot */
   const boot = () => {
-    [Nav, Tabs, Spotlight, { init: initDiagrams }, Reveal, Resume].forEach((mod) => {
+    [Nav, Tabs, Spotlight, { init: initDiagrams }, Resume].forEach((mod) => {
       try { mod.init(); } catch (err) { console.error('[portfolio] module failed:', err); }
     });
   };
